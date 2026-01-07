@@ -1,0 +1,67 @@
+{
+    "Adhesion of Colloids and Bacteria to Porous Media: A Critical Review": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Bacterial adhesion to natural and synthetic fibre-forming polymers: influence of material properties",
+                "author": [
+                    "N Čuk",
+                    "B Simončič",
+                    "R Fink",
+                    "B Tomšič"
+                ],
+                "pub_year": "2024",
+                "venue": "Polymers",
+                "abstract": "Polymer-based textiles have a major impact on human well-being, as they provide the desired functional protection and aesthetic comfort when worn. However, natural and"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.mdpi.com/2073-4360/16/17/2409",
+            "author_id": [
+                "",
+                "pe_64vIAAAAJ",
+                "hguvGlIAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:3CleSbPDEagJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D11121446739822933947%26scipsc%3D&citilm=1&update_op=library_add&info=3CleSbPDEagJ&ei=_zbLaIGyBaTWieoPvvWk8Qc&json=",
+            "num_citations": 12,
+            "citedby_url": "/scholar?cites=12110676047773444572&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:3CleSbPDEagJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-4360/16/17/2409"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "New Mexico Water Resources Research Institute",
+                "author": [
+                    "R Li",
+                    "Y Zhang",
+                    "L Wang",
+                    "Y Ma",
+                    "D Rajapakshe"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are synthetic organofluorine chemicals that have been widely used in commercial products and industrial processes. Their ubiquitous"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:D1s_95GTvVsJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D11121446739822933947%26scipsc%3D&citilm=1&update_op=library_add&info=D1s_95GTvVsJ&ei=_zbLaIGyBaTWieoPvvWk8Qc&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:D1s_95GTvVsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf"
+        }
+    ]
+}

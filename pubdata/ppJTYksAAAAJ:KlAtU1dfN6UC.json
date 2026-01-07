@@ -1,0 +1,464 @@
+{
+    "A novel risk score based on immune-related genes for hepatocellular carcinoma as a reliable prognostic biomarker and correlated with immune infiltration": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Recent progress in the immunotherapy of hepatocellular carcinoma: Non-coding RNA-based immunotherapy may improve the outcome",
+                "author": [
+                    "F Afra",
+                    "AA Mahboobipour",
+                    "AS Farid",
+                    "M Ala"
+                ],
+                "pub_year": "2023",
+                "venue": "Biomedicine & …",
+                "abstract": "Hepatocellular carcinoma (HCC) is the second most lethal cancer and a leading cause of cancer-related mortality worldwide. Immune checkpoint inhibitors (ICIs) significantly"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0753332223008958",
+            "author_id": [
+                "",
+                "",
+                "N41JyQoAAAAJ",
+                "9dXTHNsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:9r4vFsTfpTkJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=9r4vFsTfpTkJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 22,
+            "citedby_url": "/scholar?cites=4153972264597962486&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:9r4vFsTfpTkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0753332223008958"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Research Progress on the Role of Epigenetic Methylation Modification in Hepatocellular Carcinoma",
+                "author": [
+                    "J Wang",
+                    "W Gao",
+                    "H Yu",
+                    "Y Xu",
+                    "C Bai"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of …",
+                "abstract": "Hepatocellular carcinoma (HCC) stands as the prevailing form of primary liver cancer, characterized by a poor prognosis and high mortality rate. A pivotal factor in HCC"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.2147/JHC.S458734",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:06_HjAABFRMJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=06_HjAABFRMJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=1375006363105079251&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:06_HjAABFRMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.tandfonline.com/doi/pdf/10.2147/jhc.s458734"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Liver cancer multiomics reveals diverse protein kinase A disruptions convergently produce fibrolamellar hepatocellular carcinoma",
+                "author": [
+                    "D Requena",
+                    "JA Medico",
+                    "LF Soto-Ugaldi"
+                ],
+                "pub_year": "2024",
+                "venue": "Nature …",
+                "abstract": "Fibrolamellar Hepatocellular Carcinoma (FLC) is a rare liver cancer characterized by a fusion oncokinase of the genes DNAJB1 and PRKACA, the catalytic subunit of protein"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.nature.com/articles/s41467-024-55238-2",
+            "author_id": [
+                "uI01iS4AAAAJ",
+                "VWCoOGAAAAAJ",
+                "EAbfSCIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Tpob51b7au8J:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=Tpob51b7au8J&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=17251877673259211342&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Tpob51b7au8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.nature.com/articles/s41467-024-55238-2.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Multiscale network modeling reveals the gene regulatory landscape driving cancer prognosis in 32 cancer types",
+                "author": [
+                    "P Xu",
+                    "B Zhang"
+                ],
+                "pub_year": "2023",
+                "venue": "Genome Research",
+                "abstract": "Cancer is a complex disease with diverse molecular mechanisms that affect patient prognosis. Network-based approaches are effective in revealing a holistic picture of cancer"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://genome.cshlp.org/content/33/10/1806.short",
+            "author_id": [
+                "Dqy3bbkAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:XwBte1wwKVUJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=XwBte1wwKVUJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=6136489141034877023&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:XwBte1wwKVUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://genome.cshlp.org/content/33/10/1806.full.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Construction of a T-cell exhaustion-related gene signature for predicting prognosis and immune response in hepatocellular carcinoma",
+                "author": [
+                    "T Kuang",
+                    "L Zhang",
+                    "D Chai",
+                    "C Chen"
+                ],
+                "pub_year": "2023",
+                "venue": "Aging (Albany NY …",
+                "abstract": "Background: Hepatocellular carcinoma (HCC) is a heterogeneous malignancy with a rising prevalence worldwide. Immunotherapy has been shown to improve treatment outcomes for"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333082/",
+            "author_id": [
+                "",
+                "",
+                "",
+                "kRGTxBcAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:XEHc6JqZZWQJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=XEHc6JqZZWQJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=7234357267051331932&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:XEHc6JqZZWQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333082/pdf/aging-15-204830.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Cellular Senescence in Hepatocellular Carcinoma: Immune Microenvironment Insights via Machine Learning and In Vitro Experiments",
+                "author": [
+                    "X Lu",
+                    "Y Luo",
+                    "Y Huang",
+                    "Z Zhu",
+                    "H Yin",
+                    "S Xu"
+                ],
+                "pub_year": "2025",
+                "venue": "International Journal of …",
+                "abstract": "Hepatocellular carcinoma (HCC), a leading liver tumor globally, is influenced by diverse risk factors. Cellular senescence, marked by permanent cell cycle arrest, plays a crucial role in"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.mdpi.com/1422-0067/26/2/773",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "nr5ICNAAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:25d89ohqzcQJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=25d89ohqzcQJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=14181107938143016923&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:25d89ohqzcQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/1422-0067/26/2/773"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Multi-cohort validation study of a four-gene signature for risk stratification and treatment response prediction in hepatocellular carcinoma",
+                "author": [
+                    "C Liu",
+                    "Z Xiao",
+                    "S Wu",
+                    "Z Yang",
+                    "G Ji",
+                    "J Duan"
+                ],
+                "pub_year": "2023",
+                "venue": "Computers in Biology …",
+                "abstract": "Background The intricate molecular landscape of hepatocellular carcinoma (HCC) presents a significant challenge to achieving precise risk stratification through clinical genetic testing"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0010482523011599",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:JotlbUviLO8J:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=JotlbUviLO8J&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=17234398687625841446&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:JotlbUviLO8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Identification of oncogenes and tumor-suppressor genes with hepatocellular carcinoma: a comprehensive analysis based on TCGA and GEO datasets",
+                "author": [
+                    "Y Zhu",
+                    "Y Wang",
+                    "M Hu",
+                    "X Lu",
+                    "G Sun"
+                ],
+                "pub_year": "2023",
+                "venue": "Frontiers in genetics",
+                "abstract": "Aim: Existing targeted therapies for hepatocellular carcinoma (HCC) are resistant and have limitations. It is crucial to find new HCC-related target genes. Methods: RNA-sequencing"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.frontiersin.org/articles/10.3389/fgene.2022.934883/full",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:3fqp-OV96JgJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=3fqp-OV96JgJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 5,
+            "citedby_url": "/scholar?cites=11018194915034790621&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:3fqp-OV96JgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2022.934883/pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Unleashing the potential of gene signatures as prognostic and predictive tools: A step closer to personalized medicine in hepatocellular carcinoma (HCC)",
+                "author": [
+                    "A Pourbagheri‐Sigaroodi",
+                    "F Fallah"
+                ],
+                "pub_year": "2024",
+                "venue": "Cell Biochemistry …",
+                "abstract": "Hepatocellular carcinoma (HCC) is one of the growing malignancies globally, affecting a myriad of people and causing numerous cancer‐related deaths. Despite therapeutic"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/cbf.3913",
+            "author_id": [
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:nhbLDyfhn7UJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=nhbLDyfhn7UJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=13087426600046892702&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:nhbLDyfhn7UJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Different races have different immune microenvironments: comparison of White and Asian patients with liver cancer",
+                "author": [
+                    "GM Wen",
+                    "CL Song",
+                    "DH Liu"
+                ],
+                "pub_year": "2023",
+                "venue": "American Journal of …",
+                "abstract": "Different ethnic groups have different incidence rate of hepatocellular carcinoma (HCC). In addition to lifestyle and environmental factors, genetic susceptibility is also an important"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077039/",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:QCerYviM9NEJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=QCerYviM9NEJ&ei=iCbLaJ_yM_rUieoP5YihyAo&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=15128872046679500608&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:QCerYviM9NEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077039/pdf/ajcr0013-1118.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Nucleotide Metabolism and Immune Genes Can Predict the Prognostic Risk of Hepatocellular Carcinoma and the Immune Microenvironment",
+                "author": [
+                    "X Wang",
+                    "Q Cui",
+                    "Y Zhou"
+                ],
+                "pub_year": "2025",
+                "venue": "Biology",
+                "abstract": "The overall survival of hepatocellular carcinoma (HCC) remains poor, highlighting the need for better prognostic tools. Nucleotide metabolism fuels tumor progression, while the"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://www.mdpi.com/2079-7737/14/8/1079",
+            "author_id": [
+                "",
+                "43fX38UAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:s0pFSv4grQIJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=s0pFSv4grQIJ&ei=jibLaPXBMb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:s0pFSv4grQIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2079-7737/14/8/1079"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Construction of a prognostic model based on disulfidptosis-related genes and identification of CCNA2 as a novel biomarker for hepatocellular carcinoma",
+                "author": [
+                    "T Wang",
+                    "W Li",
+                    "Y Wu",
+                    "L You",
+                    "C Zheng",
+                    "J Zhang",
+                    "L Qu"
+                ],
+                "pub_year": "2024",
+                "venue": "Biology Direct",
+                "abstract": "Background Disulfidptosis, identified as an innovative form of cellular death subsequent to cuproptosis, is currently under investigation for its mechanisms in oncological contexts. In"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://link.springer.com/article/10.1186/s13062-024-00569-9",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:hjm5QyWmkvgJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=hjm5QyWmkvgJ&ei=jibLaPXBMb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:hjm5QyWmkvgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1186/s13062-024-00569-9.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A Comprehensive Bioinformatic Analysis of RNA-seq Datasets Reveals a Differential and Variable Expression of Wildtype and Variant UGT1A Transcripts in …",
+                "author": [
+                    "DG Hu",
+                    "S Marri",
+                    "JA Hulin",
+                    "RA McKinnon",
+                    "PI Mackenzie"
+                ],
+                "pub_year": "2024",
+                "venue": "Cancers",
+                "abstract": "Simple Summary UGT enzymes metabolize and detoxify numerous small molecules that are important in cancer, including carcinogens, endogenous growth regulators, and anticancer"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://www.mdpi.com/2072-6694/16/2/353",
+            "author_id": [
+                "piUT6kYAAAAJ",
+                "",
+                "EzauQygAAAAJ",
+                "OcvO5qAAAAAJ",
+                "LApJHY4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:tSw149SincEJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=tSw149SincEJ&ei=jibLaPXBMb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:tSw149SincEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2072-6694/16/2/353"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Activation of Cryptic Donor Splice Sites within the UDP-Glucuronosyltransferase (UGT) 1A First-Exon Region Generates Variant Transcripts That Encode UGT1A …",
+                "author": [
+                    "DG Hu",
+                    "S Marri",
+                    "JA Hulin",
+                    "R Ansaar"
+                ],
+                "pub_year": "2024",
+                "venue": "Drug Metabolism and …",
+                "abstract": "The human UDP-glucuronosyltransferases (UGTs) have crucial roles in metabolizing and clearing numerous small lipophilic compounds. The UGT1A locus generates nine UGT1A"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0090955624006913",
+            "author_id": [
+                "piUT6kYAAAAJ",
+                "",
+                "EzauQygAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:s392RDN-UIYJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=s392RDN-UIYJ&ei=jibLaPXBMb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:s392RDN-UIYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Risk model of nucleotide metabolism and immunity signature genes in predicting of hepatocellular carcinoma prognosis and immune microenvironment",
+                "author": [
+                    "X Wang",
+                    "Q Cui",
+                    "Y Zhou"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Background: Given the persistent poor prognosis of hepatocellular carcinoma (HCC), it is imperative to establish a multi-feature prognostic prediction model. Methods: LIHC patient"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://www.researchsquare.com/article/rs-6048868/latest",
+            "author_id": [
+                "",
+                "43fX38UAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:GyWVezq7jhoJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D12068683477546247012%26scipsc%3D&citilm=1&update_op=library_add&info=GyWVezq7jhoJ&ei=jibLaPXBMb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:GyWVezq7jhoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        }
+    ]
+}

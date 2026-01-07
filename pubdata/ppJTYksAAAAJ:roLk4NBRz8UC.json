@@ -1,0 +1,669 @@
+{
+    "Bacterial-facilitated uranium transport in the presence of phytate at Savannah River Site": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Molecular mechanisms underlying bacterial uranium resistance",
+                "author": [
+                    "T Rogiers",
+                    "R Van Houdt",
+                    "A Williamson",
+                    "N Leys"
+                ],
+                "pub_year": "2022",
+                "venue": "Frontiers in …",
+                "abstract": "Environmental uranium pollution due to industries producing naturally occurring radioactive material or nuclear accidents and releases is a global concern. Uranium is hazardous for"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.822197/full",
+            "author_id": [
+                "",
+                "MdBkJR0AAAAJ",
+                "_WFTmz4AAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jy250ZGtQKgJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=jy250ZGtQKgJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 26,
+            "citedby_url": "/scholar?cites=12123881038681812367&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:jy250ZGtQKgJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.822197/pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Predicting the occurrence of short-chain PFAS in groundwater using machine-learned Bayesian networks",
+                "author": [
+                    "R Li",
+                    "J MacDonald Gibson"
+                ],
+                "pub_year": "2022",
+                "venue": "Frontiers in Environmental Science",
+                "abstract": "In the past two decades, global manufacturing of per-and polyfluoroalkyl substances (PFAS) has shifted from long-chain compounds to short-chain alternatives in response to evidence"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.frontiersin.org/articles/10.3389/fenvs.2022.958784/full",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "46hQKqoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:AZCxprsW6rgJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=AZCxprsW6rgJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 23,
+            "citedby_url": "/scholar?cites=13324487442740383745&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:AZCxprsW6rgJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.958784/pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Adsorption of uranium (VI) from aqueous solution by phosphorylated luffa rattan activated carbon",
+                "author": [
+                    "Y Zhang",
+                    "T Ye",
+                    "Y Wang",
+                    "L Zhou",
+                    "Z Liu"
+                ],
+                "pub_year": "2021",
+                "venue": "Journal of Radioanalytical and …",
+                "abstract": "Phosphorylated activated carbon was prepared from silk gourd loofah rattan by phosphoric acid modification. The effect of pH value, original content of uranyl ions, time and"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://link.springer.com/article/10.1007/S10967-020-07592-W",
+            "author_id": [
+                "",
+                "Il9sFMAAAAAJ",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Yt-29_qk3lEJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=Yt-29_qk3lEJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 38,
+            "citedby_url": "/scholar?cites=5899333959706664802&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:Yt-29_qk3lEJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Experimental and computational study on the inhibitory effect of phytic acid on U (VI) biomineralization by Shewanella putrefaciens",
+                "author": [
+                    "X Lu",
+                    "Y Zhang",
+                    "W Cheng",
+                    "Y Liu",
+                    "X Wu",
+                    "X Li"
+                ],
+                "pub_year": "2022",
+                "venue": "Chemical Engineering …",
+                "abstract": "Uranyl (UO 2 2+) species with hexavalent U (VI) oxidation state is the most ubiquitous form of uranium in natural minerals, underground water, contaminated soils, and"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1385894722038475",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "qKvXbEoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:zPHk-RUDLbgJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=zPHk-RUDLbgJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 22,
+            "citedby_url": "/scholar?cites=13271267069852447180&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:zPHk-RUDLbgJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effect of solution chemistry on the transport of short-chain and long-chain perfluoroalkyl carboxylic acids (PFCAs) in saturated porous media",
+                "author": [
+                    "L Qi",
+                    "R Li",
+                    "Y Wu",
+                    "X Lin",
+                    "G Chen"
+                ],
+                "pub_year": "2022",
+                "venue": "Chemosphere",
+                "abstract": "Perfluorocarboxylic acids (PFCAs) are one of the most widely detected classes of PFAS in the global environment after decades of intensive use. This study investigated the impact of"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653522016538",
+            "author_id": [
+                "",
+                "ppJTYksAAAAJ",
+                "4FjRW2sAAAAJ",
+                "srJk-TsAAAAJ",
+                "Pb56-Q8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:JsCnsHHF3-QJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=JsCnsHHF3-QJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 23,
+            "citedby_url": "/scholar?cites=16492117452539805734&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:JsCnsHHF3-QJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4055014"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Surface adsorption and bioreduction of uranium in low-concentration uranium-containing wastewater induced by Jonesia quinghaiensis ZFSY-01",
+                "author": [
+                    "K Zhang",
+                    "C Tang",
+                    "H Chen",
+                    "P Mao",
+                    "G Feng"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Water Process …",
+                "abstract": "Bacteria can play a crucial role in preventing uranium migration during wastewater treatment and have garnered significant attention in the field of radioactive pollution prevention"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714425001345",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:wFU0KTNOLmIJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=wFU0KTNOLmIJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=7074678046287222208&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:wFU0KTNOLmIJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Surface interaction and biomineralization of uranium induced by the living and dead bacterial ghosts of Kocuria sp.",
+                "author": [
+                    "X Nie",
+                    "Y Wang",
+                    "F Dong",
+                    "W Cheng",
+                    "X Lu",
+                    "C Ding"
+                ],
+                "pub_year": "2022",
+                "venue": "Journal of …",
+                "abstract": "Many researchers investigated that living bacteria could combine with uranium in the water and form bio-minerals. However, the key components and process in promoting the forming"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2213343722001683",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:7qdNuVyKmSoJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=7qdNuVyKmSoJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 20,
+            "citedby_url": "/scholar?cites=3069636751880202222&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:7qdNuVyKmSoJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Uranium biomineralization with phosphate—biogeochemical process and its application",
+                "author": [
+                    "D Zhang",
+                    "X Chen",
+                    "SL Larson",
+                    "JH Ballard"
+                ],
+                "pub_year": "2020",
+                "venue": "ACS Earth and Space …",
+                "abstract": "Anthropogenic activities involving uranium mining, nuclear fuel processing, nuclear weapon production, or nuclear power plant accidents have polluted soil and groundwater. As a"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acsearthspacechem.0c00252",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:lWh1ArKvQ5QJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=lWh1ArKvQ5QJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 28,
+            "citedby_url": "/scholar?cites=10683575920133236885&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:lWh1ArKvQ5QJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://repository.library.noaa.gov/view/noaa/45607/noaa_45607_DS1.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Unraveling response mechanism of electron transport mechanism to uranium-exposure in Bacillus sp. X02",
+                "author": [
+                    "H Yi",
+                    "C Zou",
+                    "D Ding",
+                    "G Li",
+                    "J Wang",
+                    "A Li"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Water Process …",
+                "abstract": "With the development of the uranium mining industry, the remediation of uranium pollution is an urgent environmental problem to be solved. Bioreduction is currently recognized as a U"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714424000266",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ThVDw0ctLW0J:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=ThVDw0ctLW0J&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=7866993910328005966&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:ThVDw0ctLW0J:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4591360"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Equilibrium, kinetics and thermodynamics of biosorption of U(VI) by Jonesia quinghaiensis strain ZFSY-01 isolated from the wastewater of a uranium mine",
+                "author": [
+                    "G Xie",
+                    "H Chen",
+                    "P Mao",
+                    "G Feng"
+                ],
+                "pub_year": "2023",
+                "venue": "Journal of Water and Health",
+                "abstract": "The adsorption ability of a native Jonesia quinghaiensis strain ZFSY-01, a microorganism isolated from uranium tailing wastewater, to U (VI) in wastewater under different conditions"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://iwaponline.com/jwh/article-abstract/21/8/1086/96202",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:4ypu2Zu4wcwJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=4ypu2Zu4wcwJ&ei=BibLaN60M5CP6rQPrYy9yAI&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=14754276833749773027&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:4ypu2Zu4wcwJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://iwaponline.com/jwh/article-pdf/21/8/1086/1276738/jwh0211086.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Bacillus sp. strain MRS-1: A potential candidate for uranyl biosorption from uranyl polluted sites",
+                "author": [
+                    "J Hoyle-Gardner",
+                    "VLD Badisa",
+                    "S Sher",
+                    "L Runwei"
+                ],
+                "pub_year": "2023",
+                "venue": "Saudi Journal of …",
+                "abstract": "The uranyl tolerance of a metal-resistant Bacillus sp. strain MRS-1, was determined in this current study. This was done due to a rise in anthropogenic activities, such as the production"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1319562X23003182",
+            "author_id": [
+                "",
+                "",
+                "YOfPVpYAAAAJ",
+                "ppJTYksAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:St35r8oG1vkJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=St35r8oG1vkJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=18002584028065684810&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:St35r8oG1vkJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S1319562X23003182"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Reduction and bacterial adsorption of dissolved mercuric ion by indigenous bacteria at the Oak Ridge Reservation site",
+                "author": [
+                    "R Li",
+                    "L Qi",
+                    "V Ibeanusi",
+                    "V Badisa",
+                    "S Brooks",
+                    "G Chen"
+                ],
+                "pub_year": "2021",
+                "venue": "Chemosphere",
+                "abstract": "Mercury exists in various forms in the environment and the indigenous bacteria mediated processes have the potential to be used for mercury remediation. In this study, two mixed"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653521011000",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "",
+                "",
+                "",
+                "_iTxW-kAAAAJ",
+                "Pb56-Q8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:LGZwYuuMpCsJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=LGZwYuuMpCsJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=3144793382408185388&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:LGZwYuuMpCsJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://www.sciencedirect.com/science/article/am/pii/S0045653521011000"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Ecosystem assessment to support innovative advancements in soil sustainability in the major land resource areas of Mississippi through geochemical and …",
+                "author": [
+                    "GO Akinbi",
+                    "Q Lin",
+                    "TE Fiola",
+                    "RS Rathore"
+                ],
+                "pub_year": "2025",
+                "venue": "… Science and Pollution …",
+                "abstract": "In the present study, the ecosystem of Roebuck (RF) and Nesbit blueberry plantation (NBP) farms in Mississippi state, USA that differed by type of fertilizer treatment was assessed"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://link.springer.com/article/10.1007/s11356-025-36490-5",
+            "author_id": [
+                "",
+                "",
+                "",
+                "9ojJUuQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qtXlQ8dq47wJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=qtXlQ8dq47wJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:qtXlQ8dq47wJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The effect of bacteria on uranium sequestration stability by different forms of phosphorus",
+                "author": [
+                    "WF Tan",
+                    "ZW Deng",
+                    "JW Lv",
+                    "DS Tang",
+                    "JX Li"
+                ],
+                "pub_year": "2025",
+                "venue": "Environmental …",
+                "abstract": "Immobilisation of uranium (U (VI)) by direct precipitation of uranyl phosphate (UP) exhibits a great potential application in the remediation of U (VI)-contaminated environments"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.1080/09593330.2024.2372050",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:nh6HmJbN_IYJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=nh6HmJbN_IYJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=9726875341901209246&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:nh6HmJbN_IYJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://www.researchsquare.com/article/rs-3835686/latest.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A complex network theoretic approach for interdependence investigation: An application to radionuclide behavior in the subsurface",
+                "author": [
+                    "BL Narayanan",
+                    "A Yosri",
+                    "M Ezzeldin"
+                ],
+                "pub_year": "2021",
+                "venue": "Computers & …",
+                "abstract": "The failure of uranium mine tailings dams results in the infiltration and spreading of tailings in the subsurface. The fate and transport of radionuclides in the subsurface depends on"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0098300421002041",
+            "author_id": [
+                "",
+                "EqgPC4UAAAAJ",
+                "i3EKgN4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:YGFuOp7bPGQJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=YGFuOp7bPGQJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=7222889375027061088&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:YGFuOp7bPGQJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Geomicrobiological Factors That Control Bioremediation of Uranium-Debased Sites",
+                "author": [
+                    "M Nongkhlaw",
+                    "SR Joshi"
+                ],
+                "pub_year": "2025",
+                "venue": "Mineral Transformation and Bioremediation by …",
+                "abstract": "The growing demand for alternate source of energy has made uranium the most sought mineral in the world. Mining for this naturally occurring energy-rich element has increased in"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://link.springer.com/chapter/10.1007/978-981-96-3033-2_18",
+            "author_id": [
+                "",
+                "qdHjZgwAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:enB9q7jGecUJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=enB9q7jGecUJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:enB9q7jGecUJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Mineral Transformation and Bioremediation by Geo-Microbes",
+                "author": [
+                    "SR Joshi",
+                    "P Verma",
+                    "S Banerjee"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Until recently, geomicrobiology has been a least concerned branch of biology. However, it has now revolutionized the field of biology worldwide. Needless to say that the interest in"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3033-2.pdf",
+            "author_id": [
+                "qdHjZgwAAAAJ",
+                "1z7zJyQAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:KicjXXOBVHwJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=KicjXXOBVHwJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:KicjXXOBVHwJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The Leaching, Extraction and Bioremediation of Metals Found in Florida Phosphogypsum",
+                "author": [
+                    "IS Council"
+                ],
+                "pub_year": "2020",
+                "venue": "NA",
+                "abstract": "Phosphogypsum (PG) is a major byproduct of the digestion of phosphate rock for the production of phosphoric acid. Remaining in the PG after production are varying quantities"
+            },
+            "filled": false,
+            "gsrank": 18,
+            "pub_url": "https://search.proquest.com/openview/e77a1b3537bbe084106912dd6b17e035/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:PMxfJoBYNjYJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=PMxfJoBYNjYJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=3906407034213354556&as_sdt=805&sciodt=0,3&hl=en",
+            "url_related_articles": "/scholar?q=related:PMxfJoBYNjYJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "New Mexico Water Resources Research Institute",
+                "author": [
+                    "R Li",
+                    "Y Zhang",
+                    "L Wang",
+                    "Y Ma",
+                    "D Rajapakshe"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are synthetic organofluorine chemicals that have been widely used in commercial products and industrial processes. Their ubiquitous"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:D1s_95GTvVsJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=D1s_95GTvVsJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:D1s_95GTvVsJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Bacteria Mediated Uranium Species Transformation and Immobilization Mechanism in a Phosphate-rich System",
+                "author": [
+                    "W Tan",
+                    "ZW Deng",
+                    "J Lv",
+                    "D Tang",
+                    "J Li",
+                    "C Pang"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "Uranium tailings without reliable anti-seepage treatment in the early years of mining and metallurgy has become a potential source of pollution. This work sought to explore the"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://assets-eu.researchsquare.com/files/rs-2147387/v2/367486e9-7f33-47c6-92a9-fce4048627c8.pdf",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Q17hNkxr6VYJ:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=Q17hNkxr6VYJ&ei=DibLaOjhCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Q17hNkxr6VYJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://assets-eu.researchsquare.com/files/rs-2147387/v2/367486e9-7f33-47c6-92a9-fce4048627c8.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Les communautés bactériennes d'environnements radioactifs naturels et anthropisés: discrimination des facteurs environnementaux les structurant et caractérisation …",
+                "author": [
+                    "G Holub"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "L'étude des communautés bactériennes provenant de milieux enrichis ou contaminés en radionucléides permet de mieux comprendre l'effet de la radioactivité sur ces communautés"
+            },
+            "filled": false,
+            "gsrank": 21,
+            "pub_url": "https://theses.hal.science/tel-04217974/",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:k6xzjRy1z-oJ:scholar.google.com/&output=cite&scirp=20&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=k6xzjRy1z-oJ&ei=FSbLaLywM4fWieoPx8ay6Ao&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:k6xzjRy1z-oJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3",
+            "eprint_url": "https://theses.hal.science/tel-04217974/document"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Uranium Removal from Contaminated Environments Using Bacillus Species and Investigation of Mechanism Through Proteomic Studies",
+                "author": [
+                    "JR Hoyle-Gardner"
+                ],
+                "pub_year": "2021",
+                "venue": "NA",
+                "abstract": "Heavy metals contamination poses a serious threat to water, soil and human health. Uranium is one of the heavy metals. Globally, more than 109 tons of uranium contaminated"
+            },
+            "filled": false,
+            "gsrank": 22,
+            "pub_url": "https://search.proquest.com/openview/0189505b924ff964099869080c190924/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qWkDXwlCDewJ:scholar.google.com/&output=cite&scirp=21&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D805%26sciodt%3D0,3%26cites%3D13226998407057225453%26scipsc%3D&citilm=1&update_op=library_add&info=qWkDXwlCDewJ&ei=FSbLaLywM4fWieoPx8ay6Ao&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:qWkDXwlCDewJ:scholar.google.com/&scioq=&hl=en&as_sdt=805&sciodt=0,3"
+        }
+    ]
+}

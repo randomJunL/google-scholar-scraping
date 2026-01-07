@@ -1,0 +1,678 @@
+{
+    "Predicting the occurrence of short-chain PFAS in groundwater using machine-learned Bayesian networks": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Advancing groundwater quality predictions: Machine learning challenges and solutions",
+                "author": [
+                    "JA Torres-Martinez",
+                    "J Mahlknecht",
+                    "M Kumar"
+                ],
+                "pub_year": "2024",
+                "venue": "Science of the Total …",
+                "abstract": "Machine learning (ML) is revolutionizing groundwater quality research by enhancing predictive accuracy and management strategies for contamination. This"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969724051234",
+            "author_id": [
+                "mylWSGsAAAAJ",
+                "h4QHghoAAAAJ",
+                "5jI0wc4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6dH58qpJvAQJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=6dH58qpJvAQJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=341228670343041513&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6dH58qpJvAQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Fate, distribution, and transport dynamics of Per-and Polyfluoroalkyl Substances (PFASs) in the environment",
+                "author": [
+                    "MS Alam",
+                    "A Abbasi",
+                    "G Chen"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Environmental Management",
+                "abstract": "Per-and Polyfluoroalkyl Substances (PFASs) are persistent organic pollutants with significant environmental and health impacts due to their widespread occurrence"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0301479724031499",
+            "author_id": [
+                "9r-8sL8AAAAJ",
+                "DDdAMfYAAAAJ",
+                "Pb56-Q8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:_ffT5_gPV1YJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=_ffT5_gPV1YJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=6221458971951364093&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:_ffT5_gPV1YJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Advancements in artificial intelligence-based technologies for PFAS detection, monitoring, and management",
+                "author": [
+                    "J Park",
+                    "JH Baik",
+                    "S Adjei-Nimoh",
+                    "WH Lee"
+                ],
+                "pub_year": "2025",
+                "venue": "Science of the Total Environment",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are persistent environmental contaminants with strong carbon‑fluorine (Csingle bondF) bonds that contribute to bioaccumulation and long"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969725011775",
+            "author_id": [
+                "",
+                "-HwwqgQAAAAJ",
+                "jXqCc0UAAAAJ",
+                "-kgR5oQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:GMwJOID8NUkJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=GMwJOID8NUkJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=5275400166160583704&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:GMwJOID8NUkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Associations of cord plasma per-and polyfluoroakyl substances (PFAS) with neonatal and child body composition and adiposity: The GUSTO study",
+                "author": [
+                    "LW Chen",
+                    "S Ng",
+                    "MT Tint",
+                    "N Michael"
+                ],
+                "pub_year": "2024",
+                "venue": "Environment …",
+                "abstract": "Background The influence of prenatal exposure to per-and poly-fluoroalkyl substances (PFAS) on birth size and offspring adiposity is unclear, especially for the newer, shorter"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S016041202300613X",
+            "author_id": [
+                "PhAXzewAAAAJ",
+                "",
+                "",
+                "ng4_i-wAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xOtzHItwBREJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=xOtzHItwBREJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 15,
+            "citedby_url": "/scholar?cites=1226510216308452292&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:xOtzHItwBREJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S016041202300613X"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Comprehensive review of global perspectives on per-and Polyfluoroalkyl compounds: occurrence, fate, and remediation in groundwater systems",
+                "author": [
+                    "M Benaafi",
+                    "A Bafaqeer"
+                ],
+                "pub_year": "2024",
+                "venue": "Water",
+                "abstract": "Groundwater contamination with per-and polyfluoroalkyl compounds (PFASs) has become a growing worldwide environmental issue. The current review comprehensively evaluates the"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.mdpi.com/2073-4441/16/11/1583",
+            "author_id": [
+                "wL-YLkYAAAAJ",
+                "zVt5bngAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6fc9OwNiSHwJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=6fc9OwNiSHwJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 12,
+            "citedby_url": "/scholar?cites=8955515625044572137&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6fc9OwNiSHwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-4441/16/11/1583"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Predicting groundwater PFOA exposure risks with Bayesian networks: Empirical impact of data preprocessing on model performance",
+                "author": [
+                    "R Li",
+                    "JMD Gibson"
+                ],
+                "pub_year": "2023",
+                "venue": "Environmental Science & Technology",
+                "abstract": "The plethora of data on PFASs in environmental samples collected in response to growing concern about these chemicals could enable the training of machine-learning models for"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.est.3c00348",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "46hQKqoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:9GaXuTtS9C8J:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=9GaXuTtS9C8J&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=3455477230570268404&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:9GaXuTtS9C8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Prediction of 35 target per-and polyfluoroalkyl substances (PFASs) in California groundwater using multilabel semisupervised machine learning",
+                "author": [
+                    "J Dong",
+                    "G Tsai",
+                    "CI Olivares"
+                ],
+                "pub_year": "2023",
+                "venue": "ACS ES&T Water",
+                "abstract": "Comprehensive monitoring of perfluoroalkyl and polyfluoroalkyl substances (PFASs) is challenging because of the high analytical cost and an increasing number of analytes. We"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acsestwater.3c00134",
+            "author_id": [
+                "3l6ALskAAAAJ",
+                "",
+                "WGLrJoUAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:3aQkeh-Uo4QJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=3aQkeh-Uo4QJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=9557645697124443357&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:3aQkeh-Uo4QJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.acs.org/doi/pdf/10.1021/acsestwater.3c00134"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "An artificial intelligence platform for automated PFAS subgroup classification: A discovery tool for PFAS screening",
+                "author": [
+                    "A Su",
+                    "Y Cheng",
+                    "C Zhang",
+                    "YF Yang",
+                    "YB She"
+                ],
+                "pub_year": "2024",
+                "venue": "Science of The Total …",
+                "abstract": "Since structural analyses and toxicity assessments have not been able to keep up with the discovery of unknown per-and polyfluoroalkyl substances (PFAS), there is an urgent need"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969724013688",
+            "author_id": [
+                "c3Rza-4AAAAJ",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:lTIVk_cKl_gJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=lTIVk_cKl_gJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 16,
+            "citedby_url": "/scholar?cites=17912798101330277013&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:lTIVk_cKl_gJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/64da1fa2dfabaf06ff42804b/original/an-artificial-intelligence-platform-for-automated-pfas-subgroup-classification-a-discovery-tool-for-pfas-screening.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Transforming PFAS management: A critical review of machine learning applications for enhanced monitoring and treatment",
+                "author": [
+                    "MHU Rahman",
+                    "R Sikder",
+                    "TA Tonmoy"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Water …",
+                "abstract": "Traditional approaches for managing per-and polyfluoroalkyl substances (PFAS) face significant limitations in cost, efficiency, and predictive capability, despite recent advances in"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714425000133",
+            "author_id": [
+                "AtrT4uwAAAAJ",
+                "QRpOhggAAAAJ",
+                "wQR5QVsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Q6V7q5Jxcs8J:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=Q6V7q5Jxcs8J&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=14948134987952268611&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Q6V7q5Jxcs8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Per-and poly-fluoroalkyl substances (PFAS) contamination of surface waters by historic landfills via groundwater plumes: ecosystem exposure and downstream mass …",
+                "author": [
+                    "JW Roy",
+                    "VR Propp",
+                    "T Hua",
+                    "SJ Brown"
+                ],
+                "pub_year": "2025",
+                "venue": "… Science: Processes & …",
+                "abstract": "Many historic landfill sites have groundwater plumes that discharge to nearby surface waters. Recent research indicates that leachate of historic landfills can contain elevated"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://pubs.rsc.org/en/content/articlehtml/2025/em/d4em00612g",
+            "author_id": [
+                "mEnuBv4AAAAJ",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6k4UEg6hPXoJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=6k4UEg6hPXoJ&ei=fyXLaOmVE9XSieoPr9LxOQ&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=8808373528011493098&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6k4UEg6hPXoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.rsc.org/en/content/articlepdf/2025/em/d4em00612g"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A multi-factor analysis linking environmental stressors with presence of per-and polyfluoroalkyl substances (PFAS) in a coastal lagoon",
+                "author": [
+                    "SE Santiago Borrés",
+                    "S Kumar",
+                    "JC Bonzongo"
+                ],
+                "pub_year": "2024",
+                "venue": "ACS ES&T …",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) pose significant environmental and health risks due to their unique physicochemical properties, which influence their environmental fate and"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acsestwater.4c00286",
+            "author_id": [
+                "eiG2gzkAAAAJ",
+                "evzrWQQAAAAJ",
+                "kfPdK5sAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Pfrfp8opdMAJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=Pfrfp8opdMAJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=13867755102957206077&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Pfrfp8opdMAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "PFAS in Rural US Well Water: Using Participatory Science to Identify and Communicate Results to Address Risks",
+                "author": [
+                    "E Wood",
+                    "RE Mulhern",
+                    "JMD Gibson"
+                ],
+                "pub_year": "2025",
+                "venue": "Environmental …",
+                "abstract": "Drinking water contributes 1.2–61% of perfluoroalkyl and polyfluoroalkyl substances (PFAS) exposure, but little information is available on PFAS in private wells serving 17% of the US"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.est.5c02521",
+            "author_id": [
+                "",
+                "h68E0NIAAAAJ",
+                "46hQKqoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:1HfzU2pQIUIJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=1HfzU2pQIUIJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:1HfzU2pQIUIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.5c02521"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Exposure of free-ranging white-tailed deer (Odocoileus virginianus) to per-and polyfluoroalkyl substances (PFAS) at PFAS-impacted sites in Minnesota",
+                "author": [
+                    "K LaSharr",
+                    "DP Scher",
+                    "S Streets",
+                    "M Carstensen",
+                    "B Keller"
+                ],
+                "pub_year": "2025",
+                "venue": "Chemosphere",
+                "abstract": "Wildlife harvested for human consumption in areas with environmental contamination may pose risks to human health. We assessed levels of per-and polyfluoroalkyl substances"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653525005892",
+            "author_id": [
+                "",
+                "",
+                "",
+                "Zqu15qUAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:zXTj9QfrR4gJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=zXTj9QfrR4gJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:zXTj9QfrR4gJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0045653525005892"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A perspective of emerging trends in integrated PFAS detection and remediation technologies with data driven approaches",
+                "author": [
+                    "S Yaghoobian",
+                    "MAR Ubillus",
+                    "L Zhai",
+                    "JH Hwang"
+                ],
+                "pub_year": "2025",
+                "venue": "Chemical Science",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are highly persistent synthetic chemicals that pose severe environmental and health risks, prompting increasingly stringent regulations"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://pubs.rsc.org/en/content/articlehtml/2025/sc/d5sc01624j",
+            "author_id": [
+                "wPrkHtoAAAAJ",
+                "",
+                "LCkw0hQAAAAJ",
+                "ZWp3h2cAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:TW73nUo6cVoJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=TW73nUo6cVoJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:TW73nUo6cVoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.rsc.org/en/content/articlepdf/2025/sc/d5sc01624j"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Incidence of Pollution, Bioaccumulation, Biomagnification, and Toxic Effects of Per-and Polyfluoroalkyl Substances (PFAS) in Aquatic Ecosystems: A Review",
+                "author": [
+                    "C Wang",
+                    "JT Magnuson",
+                    "C Zheng",
+                    "W Qiu"
+                ],
+                "pub_year": "2025",
+                "venue": "Aquatic Toxicology",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are persistently accumulated in both environmental media and biological systems, leading to significant toxicological effects"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0166445X25002334",
+            "author_id": [
+                "",
+                "Ub6lvd4AAAAJ",
+                "g0FPeQsAAAAJ",
+                "gCxX9rAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:bI_fWuwHrFMJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=bI_fWuwHrFMJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=6029202712860528492&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:bI_fWuwHrFMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Merits, limitations and innovation priorities for heterogeneous catalytic platforms to destroy PFAS",
+                "author": [
+                    "S Glass",
+                    "HA Santiago-Cruz",
+                    "W Chen",
+                    "T Zhang",
+                    "J Guelfo"
+                ],
+                "pub_year": "2025",
+                "venue": "Nature Water",
+                "abstract": "Heterogeneous catalysis has the potential to efficiently and sustainably mineralize per-and polyfluoroalkyl substances (PFAS) with low material and energy inputs. However, the"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://www.nature.com/articles/s44221-025-00433-8",
+            "author_id": [
+                "lLTWb2IAAAAJ",
+                "wU3DN0EAAAAJ",
+                "",
+                "",
+                "4PC5pT8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Mgm_O9KLmD4J:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=Mgm_O9KLmD4J&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=4510508761873320242&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Mgm_O9KLmD4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://alvarez.rice.edu/files/2025/05/422.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Environmental risk of per-and polyfluoroalkyl substances (PFAS) in freshwater ecosystems: Integrating predictive and empirical toxicity models",
+                "author": [
+                    "MR Razak",
+                    "DEM Haron",
+                    "MQJ Roslan",
+                    "AZ Aris"
+                ],
+                "pub_year": "2025",
+                "venue": "… and Environmental Safety",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) have garnered global attention due to their toxic nature, tendency to accumulate in organisms, and resilience to natural degradation"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S014765132501084X",
+            "author_id": [
+                "WDWyP34AAAAJ",
+                "",
+                "c55ybqYAAAAJ",
+                "7pUFcrsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:oERnOYV1IXYJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=oERnOYV1IXYJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:oERnOYV1IXYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S014765132501084X"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Assessing presence of per-and polyfluoroalkyl substances (PFAS) in the Indian River Lagoon: A Bayesian approach to understanding the impact of environmental …",
+                "author": [
+                    "S Kumar",
+                    "SES Borrés",
+                    "JCJ Bonzongo",
+                    "KYD Quiñones"
+                ],
+                "pub_year": "2025",
+                "venue": "Chemosphere",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are persistent environmental pollutants, and their presence in aquatic environments, especially coastal waters, poses significant"
+            },
+            "filled": false,
+            "gsrank": 18,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653525002292",
+            "author_id": [
+                "evzrWQQAAAAJ",
+                "eiG2gzkAAAAJ",
+                "kfPdK5sAAAAJ",
+                "t8vTtBQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Go_Gj3Zaq7gJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=Go_Gj3Zaq7gJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=13306828989261057818&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Go_Gj3Zaq7gJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5034783"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Geospatial and socioeconomic factors of PFAS contamination in private drinking water wells: Insights for monitoring and management",
+                "author": [
+                    "K Kosiarski",
+                    "TL Veith",
+                    "FA Kibuye",
+                    "J Fetter"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "Due to limited regulation of private wells, individuals who rely on wells as a potable water supply frequently face significant challenges in ensuring safe drinking water. Widespread"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0301479725018390",
+            "author_id": [
+                "",
+                "vNxIFJIAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Z2ycaEGdv_gJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=Z2ycaEGdv_gJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Z2ycaEGdv_gJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0301479725018390"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The impact of PFAS on the public health and safety of future food supply in Europe: Challenges and AI technologies solutions of environmental sustainability",
+                "author": [
+                    "I Adamopoulos",
+                    "A Valamontes",
+                    "J Karantonis",
+                    "N Syrou"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are persistent organic pollutants used in everyday products. They pose a significant threat to global agricultural sustainability and"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://www.preprints.org/manuscript/202502.1091",
+            "author_id": [
+                "8rKzH-4AAAAJ",
+                "AifUEgIAAAAJ",
+                "k9ttT5sAAAAJ",
+                "ysf4NDQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qH894ofMCPwJ:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=qH894ofMCPwJ&ei=iSXLaIPABMfOieoPt5CiiQg&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=18160990381359857576&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:qH894ofMCPwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.preprints.org/frontend/manuscript/32a3ddd2907c59571e118f49b436b4bd/download_pub"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Advances and Research Gaps for PFAS Modeling in Watersheds and Receiving Waters",
+                "author": [
+                    "HX Zhang",
+                    "M Babbar-Sebens"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "Forum papers are thought-provoking opinion pieces or essays founded in fact, sometimes containing speculation, on a civil engineering topic of general interest and relevance to the"
+            },
+            "filled": false,
+            "gsrank": 21,
+            "pub_url": "https://ascelibrary.org/doi/abs/10.1061/JOEEDU.EEENG-8137",
+            "author_id": [
+                "",
+                "xXHEaAUAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:u_PlgYcnfAgJ:scholar.google.com/&output=cite&scirp=20&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=u_PlgYcnfAgJ&ei=lCXLaLeqL6TWieoPvvWk8Qc&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:u_PlgYcnfAgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Estimating the individual stillborn rate from easy-to-collect sow data on farm: an application of the bayesian network model",
+                "author": [
+                    "C Teixeira Costa",
+                    "G Boulbria",
+                    "C Dutertre"
+                ],
+                "pub_year": "2024",
+                "venue": "Porcine Health …",
+                "abstract": "Background A high number of stillborn piglets has a negative impact on production and animal welfare. It is an important contributor to piglet mortality around farrowing and"
+            },
+            "filled": false,
+            "gsrank": 22,
+            "pub_url": "https://link.springer.com/article/10.1186/s40813-024-00395-5",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jGJ79039dVAJ:scholar.google.com/&output=cite&scirp=21&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=jGJ79039dVAJ&ei=lCXLaLeqL6TWieoPvvWk8Qc&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:jGJ79039dVAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1186/s40813-024-00395-5.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Application of Machine Learning to Understand PFAS Occurrence, Distribution, Transport and Removal in Water",
+                "author": [
+                    "A Ajao",
+                    "M Almousa"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are arguably the most common water contaminants in the world today. While several research experiments have been done to"
+            },
+            "filled": false,
+            "gsrank": 23,
+            "pub_url": "https://www.preprints.org/frontend/manuscript/a3639d328d3c14cc348c4d8bcebe6685/download_pub",
+            "author_id": [
+                "zGfrJEwAAAAJ",
+                "1brMySQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:x8UUyqy12jkJ:scholar.google.com/&output=cite&scirp=22&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D13324487442740383745%26scipsc%3D&citilm=1&update_op=library_add&info=x8UUyqy12jkJ&ei=lCXLaLeqL6TWieoPvvWk8Qc&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=4168844158814176711&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:x8UUyqy12jkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.preprints.org/frontend/manuscript/a3639d328d3c14cc348c4d8bcebe6685/download_pub"
+        }
+    ]
+}

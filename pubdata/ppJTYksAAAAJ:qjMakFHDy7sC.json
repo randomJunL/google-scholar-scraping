@@ -1,0 +1,28 @@
+{
+    "Adhesion of Colloids and Bacteria to Porous Media: A Critical Review": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Numerical and Asymptotic Solutions for Multi Particle Bridging in Filtration Process",
+                "author": [
+                    "GL Safina"
+                ],
+                "pub_year": "2024",
+                "venue": "E3S Web of Conferences",
+                "abstract": "The preservation of cultural and historic buildings is an important task for society. Historical buildings are prone to the appearance of numerous cracks and damage, therefore they"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.e3s-conferences.org/articles/e3sconf/abs/2024/63/e3sconf_form2024_03007/e3sconf_form2024_03007.html",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:g1gPZ34YtcUJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D2587099388355192406%26scipsc%3D&citilm=1&update_op=library_add&info=g1gPZ34YtcUJ&ei=1DbLaMT9OpS06rQP2uLakQ0&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:g1gPZ34YtcUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/63/e3sconf_form2024_03007.pdf"
+        }
+    ]
+}

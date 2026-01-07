@@ -1,0 +1,64 @@
+{
+    "Potentially functional genetic variants in ferroptosis‐related CREB3 and GALNT14 genes predict survival of hepatitis B virus‐related hepatocellular carcinoma": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "MUC1 and CREB3 are Hub Ferroptosis Suppressors for Nucleus Pulposus and Annulus Fibrosus Degeneration by Integrated Bioinformatics and Experimental …",
+                "author": [
+                    "X Yang",
+                    "Q Li",
+                    "L Wang",
+                    "J Chen"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Inflammation …",
+                "abstract": "Purpose Ferroptosis is an underlying mechanism for various degenerative diseases, but its role in intervertebral disc degeneration remains elusive. This study aims to explore the key"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.2147/JIR.S489052",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:1vMzQEPiD04J:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1394940133302648133%26scipsc%3D&citilm=1&update_op=library_add&info=1vMzQEPiD04J&ei=IDjLaJPRNb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:1vMzQEPiD04J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.tandfonline.com/doi/pdf/10.2147/JIR.S489052"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "GALNT14 Genetic Variants Harbor Differential Prognostic Values Linking to Distinct Macrophage Cell Types in Hepatocellular Carcinoma",
+                "author": [
+                    "YD Chu",
+                    "PH Ho",
+                    "WT Chen",
+                    "YL Shih"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "Purpose Surgical resection is the primary curative treatment for hepatocellular carcinoma (HCC), while high recurrence rates can limit the prognosis, emphasizing the need for"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.2147/JHC.S530180",
+            "author_id": [
+                "kzsDt_cAAAAJ",
+                "",
+                "",
+                "ZTDwH74AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:PIKFXb5MP7EJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1394940133302648133%26scipsc%3D&citilm=1&update_op=library_add&info=PIKFXb5MP7EJ&ei=IDjLaJPRNb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:PIKFXb5MP7EJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.tandfonline.com/doi/pdf/10.2147/JHC.S530180"
+        }
+    ]
+}

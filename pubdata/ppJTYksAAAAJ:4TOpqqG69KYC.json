@@ -1,0 +1,65 @@
+{
+    "Bacillus sp. strain MRS-1: A potential candidate for uranyl biosorption from uranyl polluted sites": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Surface adsorption and bioreduction of uranium in low-concentration uranium-containing wastewater induced by Jonesia quinghaiensis ZFSY-01",
+                "author": [
+                    "K Zhang",
+                    "C Tang",
+                    "H Chen",
+                    "P Mao",
+                    "G Feng"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Water Process …",
+                "abstract": "Bacteria can play a crucial role in preventing uranium migration during wastewater treatment and have garnered significant attention in the field of radioactive pollution prevention"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714425001345",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:wFU0KTNOLmIJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D800005%26sciodt%3D0,15%26cites%3D18002584028065684810%26scipsc%3D&citilm=1&update_op=library_add&info=wFU0KTNOLmIJ&ei=8jfLaK2VK6TQ6rQP6Lfz-AI&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=7074678046287222208&as_sdt=800005&sciodt=0,15&hl=en",
+            "url_related_articles": "/scholar?q=related:wFU0KTNOLmIJ:scholar.google.com/&scioq=&hl=en&as_sdt=800005&sciodt=0,15"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Ecosystem assessment to support innovative advancements in soil sustainability in the major land resource areas of Mississippi through geochemical and …",
+                "author": [
+                    "GO Akinbi",
+                    "Q Lin",
+                    "TE Fiola",
+                    "RS Rathore"
+                ],
+                "pub_year": "2025",
+                "venue": "… Science and Pollution …",
+                "abstract": "In the present study, the ecosystem of Roebuck (RF) and Nesbit blueberry plantation (NBP) farms in Mississippi state, USA that differed by type of fertilizer treatment was assessed"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://link.springer.com/article/10.1007/s11356-025-36490-5",
+            "author_id": [
+                "",
+                "",
+                "",
+                "9ojJUuQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qtXlQ8dq47wJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D800005%26sciodt%3D0,15%26cites%3D18002584028065684810%26scipsc%3D&citilm=1&update_op=library_add&info=qtXlQ8dq47wJ&ei=8jfLaK2VK6TQ6rQP6Lfz-AI&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:qtXlQ8dq47wJ:scholar.google.com/&scioq=&hl=en&as_sdt=800005&sciodt=0,15"
+        }
+    ]
+}

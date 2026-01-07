@@ -1,0 +1,331 @@
+{
+    "E. coli interactions, adhesion and transport in alumino-silica clays": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Bacterial anti-adhesion surface design: Surface patterning, roughness and wettability: A review",
+                "author": [
+                    "K Yang",
+                    "J Shi",
+                    "L Wang",
+                    "Y Chen",
+                    "C Liang",
+                    "L Yang"
+                ],
+                "pub_year": "2022",
+                "venue": "Journal of Materials …",
+                "abstract": "Bacterial adhesion and biofilm formation impose a heavy burden on the medical system. Bacterial adhesion on implant materials would induce inflammation and result in implant"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1005030221005594",
+            "author_id": [
+                "tmV_vcgAAAAJ",
+                "",
+                "",
+                "",
+                "",
+                "ikIqCbcAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6fudqK8_9nMJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=6fudqK8_9nMJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 282,
+            "citedby_url": "/scholar?cites=8355936182313286633&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6fudqK8_9nMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Recent design approaches, adhesion mechanisms, and applications of antibacterial surfaces",
+                "author": [
+                    "PC Uzoma",
+                    "IIN Etim",
+                    "BO Okonkwo",
+                    "OS Olanrele"
+                ],
+                "pub_year": "2023",
+                "venue": "Chemical Engineering …",
+                "abstract": "Adhesion of bacteria on surfaces and the resultant biofilm formation is a great risk to human health care services, food packaging and storage, and the marine industry. This has"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2666821123001205",
+            "author_id": [
+                "D8wvAaAAAAAJ",
+                "3FvgPJwAAAAJ",
+                "eJRGsZkAAAAJ",
+                "qFSUZeAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:O9-8dyYEbQYJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=O9-8dyYEbQYJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 42,
+            "citedby_url": "/scholar?cites=463030899953164091&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:O9-8dyYEbQYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S2666821123001205"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Development of endolysin-integrated pH-responsive antiadhesive and antibacterial coatings with nanorods for the prevention of cross-contamination in fresh produce",
+                "author": [
+                    "H Li",
+                    "C Wang",
+                    "H Shi"
+                ],
+                "pub_year": "2025",
+                "venue": "Food Research International",
+                "abstract": "Cross-contamination is a major food safety risk during the harvesting and processing of fresh produce, leading to significant losses in global human well-being and the economy"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0963996925000997",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:nWiF_hcbD9IJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=nWiF_hcbD9IJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=15136346662483880093&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:nWiF_hcbD9IJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Templated mesoporous silica outer shell for controlled silver release of a magnetically recoverable and reusable nanocomposite for water disinfection",
+                "author": [
+                    "PY Furlan",
+                    "AY Furlan",
+                    "K Kisslinger"
+                ],
+                "pub_year": "2021",
+                "venue": "ACS Applied Materials & …",
+                "abstract": "In this work, we encapsulated Fe3O4@ SiO2@ Ag (MS-Ag), a bifunctional magnetic silver core–shell structure, with an outer mesoporous silica (mS) shell to form an Fe3O4@ SiO2"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c14669",
+            "author_id": [
+                "",
+                "",
+                "tIe4e7wAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:mVvbcatRj1EJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=mVvbcatRj1EJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 10,
+            "citedby_url": "/scholar?cites=5877005835533245337&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:mVvbcatRj1EJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.osti.gov/pages/servlets/purl/1841115"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Nanomechanical probing of bacterial adhesion to biodegradable Zn alloys",
+                "author": [
+                    "K Yang",
+                    "L Wang",
+                    "D Zhang",
+                    "Y Yan",
+                    "XJ Ji",
+                    "M Cao"
+                ],
+                "pub_year": "2023",
+                "venue": "Biomaterials …",
+                "abstract": "Bacterial infections on implants cause an inflammatory response and even implant failure. Bacterial adhesion is an initial and critical step during implant infection. The prevention of"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2772950822005209",
+            "author_id": [
+                "tmV_vcgAAAAJ",
+                "",
+                "",
+                "Ou99CTgAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:JufaU6tLBaYJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=JufaU6tLBaYJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=11963051184397936422&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:JufaU6tLBaYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Removing Escherichia coli from water using zinc oxide-coated zeolite",
+                "author": [
+                    "L Wang",
+                    "W Wu",
+                    "X Xie",
+                    "H Chen",
+                    "J Lin",
+                    "DD Dionysiou"
+                ],
+                "pub_year": "2018",
+                "venue": "Water Research",
+                "abstract": "The removal of Escherichia coli (E. coli) from water by zinc oxide-coated zeolite (ZOCZ) and ZOCZ's antibacterial properties were examined in laboratory experiments using plate"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0043135418303622",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Z9D4CQgAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:u8fyffn9jDUJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=u8fyffn9jDUJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=3858738228751419323&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:u8fyffn9jDUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The attachment process and physiological properties of Escherichia coli O157:H7 on quartz",
+                "author": [
+                    "L Wang",
+                    "Y Wu",
+                    "P Cai",
+                    "Q Huang"
+                ],
+                "pub_year": "2020",
+                "venue": "BMC microbiology",
+                "abstract": "Background Manure application and sewage irrigation release many intestinal pathogens into the soil. After being introduced into the soil matrix, pathogens are commonly found to"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://link.springer.com/article/10.1186/s12866-020-02043-8",
+            "author_id": [
+                "",
+                "nRGfcn4AAAAJ",
+                "WU7fIIwAAAAJ",
+                "0wKxqpsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:zrS0XGZbzd4J:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=zrS0XGZbzd4J&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=16054588741845824718&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:zrS0XGZbzd4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1186/s12866-020-02043-8.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Mathematical modeling the transport of few-layer graphene in saturated porous media",
+                "author": [
+                    "M Fakharifar",
+                    "A Taghavy"
+                ],
+                "pub_year": "2023",
+                "venue": "Environmental Advances",
+                "abstract": "This mathematical modeling study incorporates an existing set of effluent data for FLG-NPs transport through water-saturated quartz sand to estimate kinetic particle mobility"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2666765723000431",
+            "author_id": [
+                "vGaKec0AAAAJ",
+                "ZBij68wAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:RxmZCFhHjP0J:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=RxmZCFhHjP0J&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:RxmZCFhHjP0J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S2666765723000431"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Insight into the Structure of TMA-Hectorite: A Theoretical Approach",
+                "author": [
+                    "E Scholtzová"
+                ],
+                "pub_year": "2021",
+                "venue": "Minerals",
+                "abstract": "An ab initio density functional theory method (DFT) with D3 dispersion corrections (DFT-D3) was employed to study the 64 possible models of the structure of hectorite intercalated with"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.mdpi.com/2075-163X/11/5/505",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ZC2Ouh5DWjsJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=ZC2Ouh5DWjsJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=4276804595399667044&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ZC2Ouh5DWjsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2075-163X/11/5/505"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A two-site filtration model for silica nanoaggregate mobility in porous media under high salinity conditions",
+                "author": [
+                    "A Taghavy",
+                    "I Kim",
+                    "C Huh",
+                    "DA DiCarlo"
+                ],
+                "pub_year": "2018",
+                "venue": "Journal of Nanoparticle Research",
+                "abstract": "A variable-viscosity colloid transport simulator is developed to model the mobility behavior of surface-engineered nanosilica aggregates (nSiO2) under high salinity conditions. A two-site"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://link.springer.com/article/10.1007/s11051-018-4250-2",
+            "author_id": [
+                "ZBij68wAAAAJ",
+                "wvF75zoAAAAJ",
+                "s_wAGrAAAAAJ",
+                "OFIvuBQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:R5x0Xo_obTQJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=R5x0Xo_obTQJ&ei=KCrLaJ-qCtXSieoPr9LxOQ&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=3777931364896382023&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:R5x0Xo_obTQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Amir-Taghavy/publication/325462380_A_two-site_filtration_model_for_silica_nanoaggregate_mobility_in_porous_media_under_high_salinity_conditions/links/5b4cd82daca27217ff9aff32/A-two-site-filtration-model-for-silica-nanoaggregate-mobility-in-porous-media-under-high-salinity-conditions.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Evaluation de l'adhérence gingivale et du potentiel antibactérien de surfaces structurées par laser femtoseconde pour l'implantologie orale",
+                "author": [
+                    "S Papa"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "Cette thèse traite des problèmes d'infections des implants dentaires, telles que la péri-implantite, causées par l'adhérence de bactéries parodontopathogènes. Elle explore"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://theses.hal.science/tel-04633673/",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:u5ix5jMe97AJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6669511092482571254%26scipsc%3D&citilm=1&update_op=library_add&info=u5ix5jMe97AJ&ei=MyrLaL3dDb-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:u5ix5jMe97AJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://theses.hal.science/tel-04633673/file/These-Papa-Steve-2023.pdf"
+        }
+    ]
+}

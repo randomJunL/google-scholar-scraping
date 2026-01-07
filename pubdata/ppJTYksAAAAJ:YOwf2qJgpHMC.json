@@ -1,0 +1,403 @@
+{
+    "Predicting groundwater PFOA exposure risks with Bayesian networks: Empirical impact of data preprocessing on model performance": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Advancing groundwater quality predictions: Machine learning challenges and solutions",
+                "author": [
+                    "JA Torres-Martinez",
+                    "J Mahlknecht",
+                    "M Kumar"
+                ],
+                "pub_year": "2024",
+                "venue": "Science of the Total …",
+                "abstract": "Machine learning (ML) is revolutionizing groundwater quality research by enhancing predictive accuracy and management strategies for contamination. This"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969724051234",
+            "author_id": [
+                "mylWSGsAAAAJ",
+                "h4QHghoAAAAJ",
+                "5jI0wc4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6dH58qpJvAQJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=6dH58qpJvAQJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=341228670343041513&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6dH58qpJvAQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Lanthanide metal-organic framework-based surface molecularly imprinted polymers ratiometric fluorescence probe for visual detection of perfluorooctanoic acid with a …",
+                "author": [
+                    "Y Yang",
+                    "X Liu",
+                    "B Mu",
+                    "S Meng",
+                    "S Mao",
+                    "W Tao"
+                ],
+                "pub_year": "2024",
+                "venue": "Biosensors and …",
+                "abstract": "Perfluorooctanoic acid (PFOA) poses a threat to the environment and human health due to its persistence, bioaccumulation, and reproductive toxicity. Herein, a lanthanide metal"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S095656632400335X",
+            "author_id": [
+                "yYD3RooAAAAJ",
+                "",
+                "",
+                "",
+                "zqjW_LgAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:BAo9MCCwp0gJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=BAo9MCCwp0gJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 50,
+            "citedby_url": "/scholar?cites=5235346744136239620&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:BAo9MCCwp0gJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Water quality prediction in the Yellow River source area based on the DeepTCN-GRU model",
+                "author": [
+                    "Q Tian",
+                    "W Luo",
+                    "L Guo"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Water Process Engineering",
+                "abstract": "Water quality prediction is critical in water resource management. Accurate water quality prediction can detect potential water quality issues ahead of time and provides an important"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714424002848",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:eT2ph7_2J_oJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=eT2ph7_2J_oJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 39,
+            "citedby_url": "/scholar?cites=18025647336048901497&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:eT2ph7_2J_oJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Transforming PFAS management: A critical review of machine learning applications for enhanced monitoring and treatment",
+                "author": [
+                    "MHU Rahman",
+                    "R Sikder",
+                    "TA Tonmoy"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Water …",
+                "abstract": "Traditional approaches for managing per-and polyfluoroalkyl substances (PFAS) face significant limitations in cost, efficiency, and predictive capability, despite recent advances in"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714425000133",
+            "author_id": [
+                "AtrT4uwAAAAJ",
+                "QRpOhggAAAAJ",
+                "wQR5QVsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Q6V7q5Jxcs8J:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=Q6V7q5Jxcs8J&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=14948134987952268611&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Q6V7q5Jxcs8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Data driven multiple objective optimization of AAO process towards wastewater effluent biological toxicity reduction",
+                "author": [
+                    "J Hu",
+                    "R Yin",
+                    "J Wang",
+                    "H Ren"
+                ],
+                "pub_year": "2024",
+                "venue": "npj Clean Water",
+                "abstract": "While the anaerobic-anoxic-oxic (AAO) process is the most widely applied biological wastewater treatment process in municipal wastewater treatment plants (WWTPs), it"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.nature.com/articles/s41545-024-00361-2",
+            "author_id": [
+                "",
+                "eRJcoYgAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:211bjNBibz4J:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=211bjNBibz4J&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=4498923200613932507&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:211bjNBibz4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.nature.com/articles/s41545-024-00361-2.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Multimodal Learning-Assisted Identification of Effluent Water Quality and Toxicity in Wastewater Treatment Plants",
+                "author": [
+                    "J Hu",
+                    "R Yin",
+                    "Y Pan",
+                    "J Wang",
+                    "H Ren"
+                ],
+                "pub_year": "2025",
+                "venue": "Environmental Science & …",
+                "abstract": "Effluent of wastewater treatment plants (WWTPs) poses significant ecological risks due to potential biological toxicity, demanding effective monitoring and assessment of water quality"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.est.5c04143",
+            "author_id": [
+                "",
+                "eRJcoYgAAAAJ",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:a-DtrzW6RUMJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=a-DtrzW6RUMJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:a-DtrzW6RUMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Decoding Impact of Antibiotics Stress to Nitrogen Removal in Constructed Wetlands: Overestimated?",
+                "author": [
+                    "J Feng",
+                    "Z Zou",
+                    "Z Zhang",
+                    "H Li",
+                    "B Yuan",
+                    "ML Fu"
+                ],
+                "pub_year": "2025",
+                "venue": "Water Research",
+                "abstract": "Antibiotics and nitrogen presented in aquatic environments posing significant ecological risks, which could be addressed through constructed wetlands (CWs). However, the"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0043135425010723",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "GpQNqmwAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jNcUNjOkS3MJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=jNcUNjOkS3MJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=8307914477472634764&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:jNcUNjOkS3MJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Study on prediction model of TCH degradation by three-dimensional electrocatalysis based on XGBoost and MLP",
+                "author": [
+                    "Z Dai",
+                    "W Zhang",
+                    "J Li",
+                    "Y Wu",
+                    "H Fu"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Water Process Engineering",
+                "abstract": "The prediction of Tetracycline hydrochloride (TCH) degradation using artificial intelligence (AI) has garnered increasing interest due to its potential to significantly reduce experimental"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2214714424016520",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:O8x_z07JkFoJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=O8x_z07JkFoJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=6525937200385739835&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:O8x_z07JkFoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4958716"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Infrared Electrochemiluminescence from A Water-Soluble Anion-π+ Emitter for Sensitive Perfluorooctanoic Acid Sensing",
+                "author": [
+                    "Z Han",
+                    "L Zhang",
+                    "H Xiao",
+                    "Y Zhao",
+                    "Y Feng",
+                    "B Lu"
+                ],
+                "pub_year": "2025",
+                "venue": "Analytical …",
+                "abstract": "Electrochemiluminescence (ECL) analysis stands out among various analytical methods due to its exceptional sensitivity and accuracy. However, the poor solubility of most ECL"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.analchem.4c05586",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "zjiJHCYAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ONyyWX6E6FMJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=ONyyWX6E6FMJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=6046228177950530616&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ONyyWX6E6FMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A red-emissive carbon dots-based fluorescence and colorimetric dual-mode probe for rapid and sensitive detection of perfluorooctanoic acid in environmental …",
+                "author": [
+                    "Y Liu",
+                    "G Ge",
+                    "H Liu",
+                    "Y Wang",
+                    "P Zhou",
+                    "X Su",
+                    "T Jin"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "Perfluorooctanoic acid (PFOA) is a ubiquitous persistent organic pollutant. Hence, developing effective strategies for its fast and efficient detection in environmental samples is"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1001074225003997",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:OLgy9XNq_EQJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=OLgy9XNq_EQJ&ei=3SjLaLDEBZS06rQP2uLakQ0&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:OLgy9XNq_EQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Research on Pine Wilt Disease Spread Prediction Based on an Improved Light Gradient Boosting Machine Model",
+                "author": [
+                    "H Zhou",
+                    "S Zhang",
+                    "Y Chen",
+                    "S Zhang",
+                    "Z Xu"
+                ],
+                "pub_year": "2025",
+                "venue": "…",
+                "abstract": "Pine wilt disease has caused significant damage to China's ecological and financial resources. To prevent its further spread across the country, proactive control measures are"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://apsjournals.apsnet.org/doi/abs/10.1094/PHYTO-07-24-0202-R",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:YWaxzVZ1GZ8J:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=YWaxzVZ1GZ8J&ei=4ijLaOmXJtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:YWaxzVZ1GZ8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "新污染物",
+                "author": [
+                    "王亚韡， 张秋瑞， 于南洋， 王媛， 韦斯， 方明亮"
+                ],
+                "pub_year": "2024",
+                "venue": "化学 …",
+                "abstract": "随着当今社会经济的快速发展以及工业化, 城镇化进程的加速推进, 环境污染问题的复杂性和严重性日益凸显. 除传统污染物外, 全球范围内不断出现的新污染物给环境与公众健康带来了新"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://manu56.magtech.com.cn/progchem/CN/abstract/article/1005-281X/13187",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:BAvzPT67cWUJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=BAvzPT67cWUJ&ei=4ijLaOmXJtXSieoPr9LxOQ&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=7309829546200730372&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:BAvzPT67cWUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://manu56.magtech.com.cn/progchem/CN/abstract/article/1005-281X/13187"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Application of Machine Learning to Understand PFAS Occurrence, Distribution, Transport and Removal in Water",
+                "author": [
+                    "A Ajao",
+                    "M Almousa"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are arguably the most common water contaminants in the world today. While several research experiments have been done to"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://www.preprints.org/frontend/manuscript/a3639d328d3c14cc348c4d8bcebe6685/download_pub",
+            "author_id": [
+                "zGfrJEwAAAAJ",
+                "1brMySQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:x8UUyqy12jkJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D3455477230570268404%26scipsc%3D&citilm=1&update_op=library_add&info=x8UUyqy12jkJ&ei=4ijLaOmXJtXSieoPr9LxOQ&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=4168844158814176711&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:x8UUyqy12jkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.preprints.org/frontend/manuscript/a3639d328d3c14cc348c4d8bcebe6685/download_pub"
+        }
+    ]
+}

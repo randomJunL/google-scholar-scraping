@@ -1,0 +1,493 @@
+{
+    "Characterization of leachates from landfills containing MSW-I residues": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Contaminants of concern (CoCs) pivotal in assessing the fate of MSW incineration bottom ash (MIBA): First results from India and analogy between several countries",
+                "author": [
+                    "G Gupta",
+                    "M Datta",
+                    "GV Ramana",
+                    "BJ Alappat"
+                ],
+                "pub_year": "2021",
+                "venue": "Waste Management",
+                "abstract": "Present study characterizes municipal solid waste incineration bottom ash (MIBA) from three incineration plants in Delhi with an intent to serve the dual objectives: a) assessing the"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0956053X21004700",
+            "author_id": [
+                "CEzUXBYAAAAJ",
+                "6KtB0_4AAAAJ",
+                "c_jMH2MAAAAJ",
+                "7sM-JzsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:nSSETlW7f1MJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=nSSETlW7f1MJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 20,
+            "citedby_url": "/scholar?cites=6016733602254169245&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:nSSETlW7f1MJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Environmentally responsible disposal and reuse of MSW incineration bottom ash: assessment from two Indian plants",
+                "author": [
+                    "D Bansal",
+                    "G Gupta",
+                    "GV Ramana",
+                    "M Datta"
+                ],
+                "pub_year": "2024",
+                "venue": "Clean Technologies and …",
+                "abstract": "The efforts to encourage sustainable development have brought to attention the use of secondary materials in civil engineering applications. Global experimental data suggest that"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://link.springer.com/article/10.1007/s10098-023-02550-y",
+            "author_id": [
+                "D5-sqVgAAAAJ",
+                "CEzUXBYAAAAJ",
+                "c_jMH2MAAAAJ",
+                "6KtB0_4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:wAl1spYMdHwJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=wAl1spYMdHwJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=8967806599380142528&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:wAl1spYMdHwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effect of incineration ash leachates on the hydraulic conductivity of bentonite-polymer composite geosynthetic clay liners",
+                "author": [
+                    "C Wireko",
+                    "T Abichou",
+                    "K Tian",
+                    "B Zainab",
+                    "Z Zhang"
+                ],
+                "pub_year": "2022",
+                "venue": "Waste Management",
+                "abstract": "A study was conducted to evaluate the hydraulic conductivity (k) of six bentonite-polymer composite (BPC) geosynthetic clay liners (GCLs) using five synthetic municipal solid waste"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0956053X21006565",
+            "author_id": [
+                "tnilUeUAAAAJ",
+                "zlJ-lFwAAAAJ",
+                "DDlxfpsAAAAJ",
+                "8Kn2dCQAAAAJ",
+                "IPnE6QcAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:pG0asQfmX-cJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=pG0asQfmX-cJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 27,
+            "citedby_url": "/scholar?cites=16672297266259324324&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:pG0asQfmX-cJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effect of specimen preparation on the swell index of bentonite-polymer GCLs",
+                "author": [
+                    "C Wireko",
+                    "B Zainab",
+                    "K Tian",
+                    "T Abichou"
+                ],
+                "pub_year": "2020",
+                "venue": "Geotextiles and Geomembranes",
+                "abstract": "Experiments were conducted to investigate how specimen preparation (crushing and sieving) affects the swell index (SI) of bentonite-polymer (B–P) composites and the"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0266114420300753",
+            "author_id": [
+                "tnilUeUAAAAJ",
+                "8Kn2dCQAAAAJ",
+                "DDlxfpsAAAAJ",
+                "zlJ-lFwAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:z27MmIu-e_IJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=z27MmIu-e_IJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 37,
+            "citedby_url": "/scholar?cites=17472768686087237327&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:z27MmIu-e_IJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Christian-Wireko/publication/344206394_Effect_of_Specimen_Preparation_on_Swell_Index_of_Bentonite-Polymer_GCLs/links/5fc423a7a6fdcc6cc683c6d8/Effect-of-Specimen-Preparation-on-Swell-Index-of-Bentonite-Polymer-GCLs.pdf?origin=journalDetail&_tp=eyJwYWdlIjoiam91cm5hbERldGFpbCJ9"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Coupled effect of microbiologically induced calcium carbonate and biofilms in leachate",
+                "author": [
+                    "Q Wang",
+                    "Q Miao",
+                    "F Liu",
+                    "X Wang",
+                    "Q Xu"
+                ],
+                "pub_year": "2022",
+                "venue": "Journal of Environmental …",
+                "abstract": "Fouling and clogging are persistent challenges to the collection and treatment of leachate. The main components of fouling and clogging are calcium carbonate (CaCO 3) and biofilms"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0301479722019235",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "r_ehaHAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Dq94_QbByWAJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=Dq94_QbByWAJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 9,
+            "citedby_url": "/scholar?cites=6974317733726433038&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Dq94_QbByWAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Numerical modeling of clogging of landfill leachate collection systems with co-disposal of municipal solid waste (MSW) and incinerator ash",
+                "author": [
+                    "Y Yu",
+                    "RK Rowe"
+                ],
+                "pub_year": "2021",
+                "venue": "Canadian Geotechnical Journal",
+                "abstract": "The influence of co-disposal of municipal solid waste (MSW) and incinerator ash used as daily cover on the clogging of leachate collection systems (LCSs) from landfills is examined"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://cdnsciencepub.com/doi/abs/10.1139/cgj-2019-0851",
+            "author_id": [
+                "",
+                "b0LdZgcAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:BJPAsK6PScEJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=BJPAsK6PScEJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 20,
+            "citedby_url": "/scholar?cites=13927821303072461572&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:BJPAsK6PScEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://utoronto.scholaris.ca/bitstreams/aa0c0bc0-4076-4f9a-8d9e-7e427e507d9d/download"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Comprehensive evaluation of chemicals in residual and condensate during landfill leachate evaporation",
+                "author": [
+                    "MN Goukeh",
+                    "D Ssekimpi",
+                    "BK Asefaw",
+                    "Y Tang"
+                ],
+                "pub_year": "2025",
+                "venue": "Chemosphere",
+                "abstract": "This study evaluated the trends of 44 water quality parameters by using a bench-scale rotary evaporator to evaporate three landfill leachates and two synthetic leachates. The"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653525004011",
+            "author_id": [
+                "B0QyxgMAAAAJ",
+                "o5QlLsIAAAAJ",
+                "TPIYy7AAAAAJ",
+                "RaU6PeYAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:KaCb9CelKigJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=KaCb9CelKigJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=2894307301565112361&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:KaCb9CelKigJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Impact of bottom ash co-disposed with municipal solid waste on geotextile clogging in landfills",
+                "author": [
+                    "Q Wang",
+                    "JH Ko",
+                    "H Wu",
+                    "F Liu",
+                    "Q Xu"
+                ],
+                "pub_year": "2021",
+                "venue": "Science of the Total Environment",
+                "abstract": "Co-disposal of bottom ash (BA) with municipal solid waste (MSW) in landfills is commonly used for BA management. However, BA co-disposal may cause clogging of geotextiles in"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969721008111",
+            "author_id": [
+                "",
+                "-e3WIDYAAAAJ",
+                "rNCz0ncAAAAJ",
+                "",
+                "r_ehaHAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Qd5S4wUM8WYJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=Qd5S4wUM8WYJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 16,
+            "citedby_url": "/scholar?cites=7417723280684146241&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Qd5S4wUM8WYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Isolation and characterization of quorum quenching bacteria from municipal solid waste and bottom ash co-disposal landfills",
+                "author": [
+                    "Q Wang",
+                    "X Bai",
+                    "Q Miao",
+                    "T Wang"
+                ],
+                "pub_year": "2023",
+                "venue": "Waste Management & …",
+                "abstract": "Co-landfilling of bottom ash (BA) accelerates the clogging of leachate collection systems (LCSs) and increases the risk of landfill failure. The clogging was mainly associated with bio"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://journals.sagepub.com/doi/abs/10.1177/0734242X231155807",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:UxPmXlwNwOUJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=UxPmXlwNwOUJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=16555246920594232147&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:UxPmXlwNwOUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://drive.google.com/file/d/1u9Vs074E8A0PIBTN0Hma5IN4ZuteuFW6/view"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Insight into the effect of calcium on bio-clogging behavior via quartz crystal microbalance with dissipation monitoring",
+                "author": [
+                    "Q Wang",
+                    "F Liu",
+                    "Q Xu"
+                ],
+                "pub_year": "2022",
+                "venue": "Chemosphere",
+                "abstract": "Bio-clogging of leachate collection systems has attracted much attention because of its threat to landfill slope stability and landfill landslide events. Calcium in leachate plays a vital"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653522000364",
+            "author_id": [
+                "54m7JDAAAAAJ",
+                "",
+                "r_ehaHAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:cSi8JfD-5egJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=cSi8JfD-5egJ&ei=LibLaOTKOvrUieoP5YihyAo&json=",
+            "num_citations": 7,
+            "citedby_url": "/scholar?cites=16782099893844715633&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:cSi8JfD-5egJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://drive.google.com/file/d/1AwI_bYdPWwr2AFE3nbP2qZTSXB02uCuE/view"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "An Investigation of Field Performance of Geomembrane-Geosynthetic Clay Liner Landfill Bottom Lining Systems",
+                "author": [
+                    "L Okine",
+                    "P Zhang",
+                    "T Abichou",
+                    "J Chen"
+                ],
+                "pub_year": "2023",
+                "venue": "9 th International Congress on …",
+                "abstract": "Significant research has been performed on assessing the leakage rate through GM-GCL and US Subtitle D composite lining systems using analytical solutions and empirical"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://www.issmge.org/uploads/publications/116/117/ICEG2023-279.pdf",
+            "author_id": [
+                "tRMs-gMAAAAJ",
+                "PR3baQkAAAAJ",
+                "zlJ-lFwAAAAJ",
+                "T-eBCCoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:pM1BtRf8DmEJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=pM1BtRf8DmEJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=6993804450108394916&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:pM1BtRf8DmEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.issmge.org/uploads/publications/116/117/ICEG2023-279.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Assessment of the Leaching Behavior of Landfill Mining Waste at Tiruchirappalli City in India: P. Devahi et al.",
+                "author": [
+                    "P Devahi",
+                    "D Rathod",
+                    "K Muthukkumaran"
+                ],
+                "pub_year": "2025",
+                "venue": "Indian Geotechnical Journal",
+                "abstract": "The legacy waste resulting from landfill mining activities at the Ariyamangalam dump yard has been gathered and analyzed to determine its potential for leaching metals, thus"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://link.springer.com/article/10.1007/s40098-024-01014-4",
+            "author_id": [
+                "NlI3LSMAAAAJ",
+                "Yr1ORssAAAAJ",
+                "L_3qRzIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:3AzPpxDI7WIJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=3AzPpxDI7WIJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=7128573759057759452&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:3AzPpxDI7WIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Deendayal-Rathod/publication/381962359_Assessment_of_the_Leaching_Behavior_of_Landfill_Mining_Waste_at_Tiruchirappalli_City_in_India/links/66862daa714e0b0315439e8e/Assessment-of-the-Leaching-Behavior-of-Landfill-Mining-Waste-at-Tiruchirappalli-City-in-India.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effects of Florida groundwater chemistry on the pre-Hydration and hydraulic performance of commercially available geosynthetic clay liners (GCLs)",
+                "author": [
+                    "CS Barclay",
+                    "C Wireko"
+                ],
+                "pub_year": "2023",
+                "venue": "9th International Congress on …",
+                "abstract": "Four GCLs were used in this study. Two conventional bentonite (CB): coarse grained (C-GCL) and finegrained (F-GCL) and two polymer modified bentonite (PMB) with 1.6"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://www.publishing.argo-e.com/uploads/9iceg/ICEG2023-281.pdf",
+            "author_id": [
+                "",
+                "tnilUeUAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xuFRpPG-rQoJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=xuFRpPG-rQoJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=769481056403448262&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:xuFRpPG-rQoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.publishing.argo-e.com/uploads/9iceg/ICEG2023-281.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Hydration and Permeation Properties of Conventional Bentonite and Polymer Bentonite Composite Geosynthetic Clay Liners",
+                "author": [
+                    "CS Barclay"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "The study entails commercially available GCLs compatibility with common Florida leachates when pre-hydrated with Florida groundwater chemistry before leachate contact. Based on"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://search.proquest.com/openview/dfcdbae5d96f5c6173a7958ea8185174/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:dTdVeQteXTEJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=dTdVeQteXTEJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:dTdVeQteXTEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effect of Bentonite Granule Size Distribution on Hydraulic Conductivity of Laboratory Prepared Geosynthetic Clay Liners",
+                "author": [
+                    "CS Barclay",
+                    "T Abichou"
+                ],
+                "pub_year": "NA",
+                "venue": "Geoenvironmental Engineering",
+                "abstract": "Two sodium bentonite GCLs were prepared in the laboratory: coarse-grained GCL (C-GCL) and fine-grained GCL (F-GCL). Swell index per ASTM D5890 and hydraulic conductivity"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://ascelibrary.org/doi/abs/10.1061/9780784485880.003",
+            "author_id": [
+                "",
+                "zlJ-lFwAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:zVZnvDoHNkAJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=zVZnvDoHNkAJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:zVZnvDoHNkAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Assessment of Modern Geosynthetic Clay Liners as Effective Hydraulic Barriers",
+                "author": [
+                    "CK Wireko"
+                ],
+                "pub_year": "2020",
+                "venue": "NA",
+                "abstract": "Engineered waste containment facilities like municipal solid waste (MSW) and hazardous waste landfills employ a liner system consisting of materials with low hydraulic conductivity"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://search.proquest.com/openview/88081341f938ab63aeae03aa46ef6668/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                "tnilUeUAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qPyqRR-bTCwJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=qPyqRR-bTCwJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=3192096794513964200&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:qPyqRR-bTCwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://repository.lib.fsu.edu/islandora/object/fsu:777822/datastream/PDF/view"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "生活垃圾填埋场渗滤液导排系统结垢研究现状及新挑战",
+                "author": [
+                    "王前， 苗前名， 何品晶， 徐期勇"
+                ],
+                "pub_year": "2022",
+                "venue": "环境卫生工程",
+                "abstract": "填埋是生活垃圾处理的主要方式之一, 渗滤液导排系统结垢是国内外生活垃圾填埋场面临的普遍问题, 受到越来越多的关注. 影响渗滤液导排系统结垢的因素复杂多样, 近年来由于焚烧炉渣大量"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "http://www.srhj.org.cn/CN/abstract/abstract755.shtml",
+            "author_id": [
+                "G35CbvoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:gFPi44y7BzgJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D14422969652344796323%26scipsc%3D&citilm=1&update_op=library_add&info=gFPi44y7BzgJ&ei=MibLaOOELuKIieoPyO618QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=4037401804754015104&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:gFPi44y7BzgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "http://www.srhj.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=755"
+        }
+    ]
+}

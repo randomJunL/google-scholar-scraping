@@ -1,0 +1,285 @@
+{
+    "Agricultural greenhouse gas emissions in a data-scarce region using a scenario-based modeling approach: A case study in southeastern USA": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Cover cropping and conservation tillage improve soil health in the southeastern United States",
+                "author": [
+                    "BS Farmaha",
+                    "U Sekaran"
+                ],
+                "pub_year": "2022",
+                "venue": "Agronomy Journal",
+                "abstract": "Conservation agricultural systems have a long history of development and use in the southeastern United States, but they are still not the norm on the landscape. Literature from"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.20865",
+            "author_id": [
+                "tg_XN1sAAAAJ",
+                "t6IZfqoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:CE8jKpkOwVgJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=CE8jKpkOwVgJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 109,
+            "citedby_url": "/scholar?cites=6395408996842557192&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:CE8jKpkOwVgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://acsess.onlinelibrary.wiley.com/doi/pdf/10.1002/agj2.20865"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Drought-and heatwave-associated compound extremes: A review of hotspots, variables, parameters, drivers, impacts, and analysis frameworks",
+                "author": [
+                    "M Afroz",
+                    "G Chen",
+                    "A Anandhi"
+                ],
+                "pub_year": "2023",
+                "venue": "Frontiers in Earth Science",
+                "abstract": "Droughts and heatwaves are rising concerns with regard to the frequent formation of the compound or concurrent extremes (CEs), which can cause greater havoc than an individual"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.frontiersin.org/articles/10.3389/feart.2022.914437/full",
+            "author_id": [
+                "HSWQnOcAAAAJ",
+                "Pb56-Q8AAAAJ",
+                "MU6MtBIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Vo6FJPunhLgJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=Vo6FJPunhLgJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 31,
+            "citedby_url": "/scholar?cites=13295936696995909206&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Vo6FJPunhLgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.914437/pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Modeling the dynamic nexus between climate change, ICT, and agriculture in sub-Saharan Africa: A panel quantile ARDL",
+                "author": [
+                    "NM Abdullahi",
+                    "M Danlami",
+                    "SK Kakar",
+                    "AS Bah"
+                ],
+                "pub_year": "2024",
+                "venue": "GeoJournal",
+                "abstract": "Agriculture is the cornerstone of human survival, necessitating unwavering attention to its sustainability. However, the agricultural sector of Sub-Saharan African (SSA) countries"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://link.springer.com/article/10.1007/s10708-024-11186-4",
+            "author_id": [
+                "yxQYfV0AAAAJ",
+                "",
+                "lycLQIwAAAAJ",
+                "Jc-MPV4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:SfuLpvkgAacJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=SfuLpvkgAacJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=12033935935923813193&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:SfuLpvkgAacJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Optimum fertilizer application rate to ensure yield and decrease greenhouse gas emissions in rain-fed agriculture system of the Loess Plateau",
+                "author": [
+                    "L Zhang",
+                    "R Qin",
+                    "N Chai",
+                    "H Wei",
+                    "Y Yang",
+                    "Y Wang"
+                ],
+                "pub_year": "2022",
+                "venue": "Science of The Total …",
+                "abstract": "Application of nitrogen (N) can increase the supply of N in soil and, in turn, can lead to higher yield—but also to large increase in emissions of greenhouse gases (GHGs) if applied"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969722008543",
+            "author_id": [
+                "",
+                "EquH2v8AAAAJ",
+                "jWMAMZcAAAAJ",
+                "vNM29LgAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jj7nm6XJdNQJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=jj7nm6XJdNQJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 27,
+            "citedby_url": "/scholar?cites=15309082746461568654&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:jj7nm6XJdNQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Modelling future climate effects on N2O emission and soil carbon storage in maize fields under controlled-release urea and straw incorporation",
+                "author": [
+                    "J Song",
+                    "S Bao",
+                    "J Bai",
+                    "Y Dang",
+                    "X Zeng",
+                    "J Zhou"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of …",
+                "abstract": "Controlled-release urea application and straw incorporation have been conducted in recent years as environmental-friendly and sustainable farming strategies, but the long-term effects"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0301479723026427",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:bTTGz4_IO4EJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=bTTGz4_IO4EJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=9312257174510384237&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:bTTGz4_IO4EJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Land use changes in the southeastern United States: Quantitative changes, drivers, and expected environmental impacts",
+                "author": [
+                    "R Nedd",
+                    "A Anandhi"
+                ],
+                "pub_year": "2022",
+                "venue": "Land",
+                "abstract": "Land use change analysis provides valuable information for landscape monitoring, managing, and prioritizing large area conservation practices. There has been significant"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.mdpi.com/2073-445X/11/12/2246",
+            "author_id": [
+                "",
+                "MU6MtBIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:wx3zav9S82MJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=wx3zav9S82MJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 7,
+            "citedby_url": "/scholar?cites=7202191486060010947&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:wx3zav9S82MJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-445X/11/12/2246"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Spatiotemporal variation in the agroecosystem services from corn-soybean systems under conservation practices: A case study in the Maumee River Watershed using …",
+                "author": [
+                    "A Bhattarai"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "A growing body of scientific literature has identified the potential that conservation agricultural practices can play in improving agroecosystem services, including sequestering"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://rave.ohiolink.edu/etdc/view?acc_num=osu1672852460340386",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:u50jmrysmeoJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=u50jmrysmeoJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:u50jmrysmeoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1672852460340386&disposition=inline"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Growing Toward a Low-Carbon Future",
+                "author": [
+                    "ME MIRO",
+                    "N KALRA",
+                    "J LAMB",
+                    "N CHHATIAWALA"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "As countries around the world work to meet global decarbonization targets, a range of federal and state climate policies in the United States seeks to reduce greenhouse gas"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2200/RRA2246-1/RAND_RRA2246-1.pdf",
+            "author_id": [
+                "SRgpYs4AAAAJ",
+                "qF26aBkAAAAJ",
+                "KLX0mZwAAAAJ",
+                "1Rlw6zIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:1hd2phXTyfgJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=1hd2phXTyfgJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:1hd2phXTyfgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2200/RRA2246-1/RAND_RRA2246-1.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Downscaled Climate Projection Models for Predicting State-Level Crop Suitability under Multiple Emissions Scenarios",
+                "author": [
+                    "M Clement"
+                ],
+                "pub_year": "2022",
+                "venue": "NA",
+                "abstract": "Downscaled climate projections enable localized assessments of future agricultural suitability that are actionable at state and sub-state scales. This paper presents a"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.researchgate.net/profile/Salawudeen-Usman/publication/394842038_Downscaled_Climate_Projection_Models_for_Predicting_State-Level_Crop_Suitability_under_Multiple_Emissions_Scenarios/links/68a81d0a6327cf7b63d8af1d/Downscaled-Climate-Projection-Models-for-Predicting-State-Level-Crop-Suitability-under-Multiple-Emissions-Scenarios.pdf",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:37A4fIpEwTMJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=37A4fIpEwTMJ&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:37A4fIpEwTMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Salawudeen-Usman/publication/394842038_Downscaled_Climate_Projection_Models_for_Predicting_State-Level_Crop_Suitability_under_Multiple_Emissions_Scenarios/links/68a81d0a6327cf7b63d8af1d/Downscaled-Climate-Projection-Models-for-Predicting-State-Level-Crop-Suitability-under-Multiple-Emissions-Scenarios.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A Model for predicting greenhouse gas emissions from motorcycles in Kenya",
+                "author": [
+                    "LC Cheruiyot"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": ""
+            },
+            "filled": false,
+            "gsrank": 10,
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ODFwzyXV_d8J:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6201056658495908048%26scipsc%3D&citilm=1&update_op=library_add&info=ODFwzyXV_d8J&ei=YyrLaLTcEPiu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:ODFwzyXV_d8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        }
+    ]
+}

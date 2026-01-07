@@ -1,0 +1,680 @@
+{
+    "Potentially functional variants of MAP3K14 in the NF-κB signaling pathway genes predict survival of HBV-related hepatocellular carcinoma patients": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic variants of SOS2, MAP2K1 and RASGRF2 in the RAS pathway genes predict survival of HBV-related hepatocellular carcinoma patients",
+                "author": [
+                    "Q Lin",
+                    "M Qiu",
+                    "X Wei",
+                    "Z Xiang",
+                    "Z Zhou",
+                    "I Ji",
+                    "X Liang"
+                ],
+                "pub_year": "2023",
+                "venue": "Archives of …",
+                "abstract": "The RAS pathway participates in the cascade of proliferation and cell division process, and the activated RAS pathway can lead to tumorigenesis including hepatocellular carcinoma"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://link.springer.com/article/10.1007/s00204-023-03469-5",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:gol0YjJxfhgJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=gol0YjJxfhgJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=1764972565189921154&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:gol0YjJxfhgJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic variants in m5C modification genes are associated with survival of patients with HBV-related hepatocellular carcinoma",
+                "author": [
+                    "B Chen",
+                    "M Qiu",
+                    "R Gong",
+                    "Y Liu",
+                    "Z Zhou",
+                    "Q Wen"
+                ],
+                "pub_year": "2024",
+                "venue": "Archives of …",
+                "abstract": "Hepatocellular carcinoma (HCC) is one of the most common malignant tumors with a high mortality rate. The 5-methylcytosine (m5C), a type of RNA modification, plays crucial"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://link.springer.com/article/10.1007/s00204-024-03687-5",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:7rzi8p3qtBAJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=7rzi8p3qtBAJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=1203844964520475886&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:7rzi8p3qtBAJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic Variants of UGP2 and FBP2 in the Glycolysis Pathway Independently Predict Survival of Patients with HBV-Related Hepatocellular Carcinoma",
+                "author": [
+                    "R Gong",
+                    "M Qiu",
+                    "Y Liu",
+                    "J Cao",
+                    "Z Zhou",
+                    "Q Lin"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "Purpose Glycolysis is a group of metabolic processes that may alter tumor microenvironment to have effects on the growth and proliferation of tumor cells, including liver cancer"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.2147/JHC.S492516",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:lR0L6_9bwO0J:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=lR0L6_9bwO0J&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=17131794137235529109&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:lR0L6_9bwO0J:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://www.tandfonline.com/doi/pdf/10.2147/JHC.S492516"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic variants of m6A modification genes are associated with survival of HBV‐related hepatocellular carcinoma",
+                "author": [
+                    "S Liu",
+                    "J Li",
+                    "M Qiu",
+                    "Y Liu",
+                    "Q Wen",
+                    "Q Lin"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Cellular …",
+                "abstract": "N6‐methyladenosine (m6A) is a dynamic and reversible modification process involving in a series of important biological and pathophysiological processes, including the"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jcmm.18517",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Xl5IH4nJVsQJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=Xl5IH4nJVsQJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=14147716870203530846&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:Xl5IH4nJVsQJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jcmm.18517"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic variants in p53 pathway genes affect survival of patients with HBV-related hepatocellular carcinoma",
+                "author": [
+                    "L Qin",
+                    "M Qiu",
+                    "J Tang",
+                    "S Liu",
+                    "Q Lin",
+                    "Q Huang"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of …",
+                "abstract": "Purpose P53 is a suppressor gene closely related to carcinogenesis. However, the associations between genetic variants in the p53 signaling pathway and prognosis in"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.tandfonline.com/doi/abs/10.2147/JHC.S459792",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:KP8KcrwmBMAJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=KP8KcrwmBMAJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=13836226545998036776&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:KP8KcrwmBMAJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://www.tandfonline.com/doi/pdf/10.2147/JHC.S459792"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Associations between genetic variants in sphingolipid metabolism pathway genes and hepatitis B virus-related hepatocellular carcinoma survival",
+                "author": [
+                    "B Jiang",
+                    "M Qiu",
+                    "L Qin",
+                    "J Tang",
+                    "S Zhan"
+                ],
+                "pub_year": "2024",
+                "venue": "Frontiers in …",
+                "abstract": "Background Although the sphingolipid metabolism pathway is known to play a significant role in tumor progression, there have been few studies on how genetic variants in the"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801735/",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:kKO_B4BKcPMJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=kKO_B4BKcPMJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=17541602462354350992&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:kKO_B4BKcPMJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801735/pdf/fonc-13-1252158.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Potentially functional genetic variants in RPS6KA4 and MAP2K5 in the MAPK signaling pathway predict HBV‐related hepatocellular carcinoma survival",
+                "author": [
+                    "M Qiu",
+                    "Q Lin",
+                    "Y Liu",
+                    "P Chen",
+                    "Y Zhou"
+                ],
+                "pub_year": "2023",
+                "venue": "Molecular …",
+                "abstract": "Hepatocellular carcinoma (HCC) ranks the third leading cause of cancer deaths with a dismal 5‐year survival rate. The mitogen‐activated protein kinase (MAPK) signaling"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/mc.23583",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ZaUrW0Tn7tYJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=ZaUrW0Tn7tYJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 5,
+            "citedby_url": "/scholar?cites=15487570449347093861&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:ZaUrW0Tn7tYJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/mc.23583"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Novel genetic variants in the NLRP3 inflammasome-related PANX1 and APP genes predict survival of patients with hepatitis B virus-related hepatocellular …",
+                "author": [
+                    "Y Liu",
+                    "Y Fan",
+                    "R Gong",
+                    "M Qiu",
+                    "X Wei",
+                    "Q Lin"
+                ],
+                "pub_year": "2025",
+                "venue": "Clinical and …",
+                "abstract": "Background The nod-like receptor protein 3 (NLRP3) is one of the most characterized inflammasomes involved in the pathogenesis of several cancers, including hepatocellular"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://link.springer.com/article/10.1007/s12094-024-03634-x",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:7Z2FzcOzHa8J:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=7Z2FzcOzHa8J&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=12618439384510078445&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:7Z2FzcOzHa8J:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1007/s12094-024-03634-x.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Potential role of MAP3K14 in hepatocellular carcinoma: a study based on comprehensive bioinformatical analysis and validation",
+                "author": [
+                    "K Tang",
+                    "W Lin",
+                    "D Wang",
+                    "X Hu",
+                    "Z Chen"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of …",
+                "abstract": "According to reports, MAP3K14 is considered an oncogene and is aberrantly expressed in various types of tumor cells. Its abnormal expression is closely associated with the"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10988307/",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ASpuhyc77J4J:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=ASpuhyc77J4J&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=11451592993458235905&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:ASpuhyc77J4J:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10988307/pdf/jcav15p2731.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Potentially functional genetic variants in the NRF2 signaling pathway genes are associated with HBV-related hepatocellular carcinoma survival",
+                "author": [
+                    "R Gong",
+                    "M Qiu",
+                    "J Cao",
+                    "Z Zhou",
+                    "Y Wei",
+                    "Q Wen"
+                ],
+                "pub_year": "2023",
+                "venue": "Journal of …",
+                "abstract": "The nuclear factor E2-related factor 2 (NRF2) signaling pathway is one of the most important cell defense pathways. However, it is unclear whether genetic variants in NRF2 signaling"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10647191/",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:tYOR9_x3maoJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=tYOR9_x3maoJ&ei=GibLaNCsG_iu6rQPhqiSkA8&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=12292988586253452213&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:tYOR9_x3maoJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10647191/pdf/jcav14p3387.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Multi-omics integration analysis of the amino-acid metabolism-related genes identifies putatively causal variants of ACCS associated with hepatitis B virus-related …",
+                "author": [
+                    "X Wei",
+                    "X Yang",
+                    "S Duan",
+                    "Q Lin",
+                    "M Qiu",
+                    "Q Wen",
+                    "Q Mo"
+                ],
+                "pub_year": "2025",
+                "venue": "BMC cancer",
+                "abstract": "Background Amino acid metabolism (AAM) reprogramming plays a crucial role in hepatocellular carcinoma (HCC), but its genetic pathophysiology was not fully elucidated"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://link.springer.com/article/10.1186/s12885-025-13604-3",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:iZkTXg0wqlgJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=iZkTXg0wqlgJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=6388971855349520777&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:iZkTXg0wqlgJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1186/s12885-025-13604-3.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Functional genetic variants of the disulfidptosis-related INF2 gene predict survival of hepatitis B virus-related hepatocellular carcinoma",
+                "author": [
+                    "J Wei",
+                    "Q Wen",
+                    "S Zhan",
+                    "J Cao",
+                    "Y Jiang",
+                    "J Lian"
+                ],
+                "pub_year": "2024",
+                "venue": "…",
+                "abstract": "Disulfidptosis is a novel form of programmed cell death involved in migration and invasion of cancer cells, but few studies investigated the roles of genetic variants in disulfidptosis"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://academic.oup.com/carcin/article/doi/10.1093/carcin/bgae003/7589228",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qdEjRaXxsyoJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=qdEjRaXxsyoJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=3077068662556053929&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:qdEjRaXxsyoJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Association between novel genetic variants of Notch signaling pathway genes and survival of hepatitis B virus‐related hepatocellular carcinoma",
+                "author": [
+                    "L Qin",
+                    "M Qiu",
+                    "Q Lin",
+                    "B Jiang",
+                    "S Zhan",
+                    "X Wei"
+                ],
+                "pub_year": "2024",
+                "venue": "Cancer …",
+                "abstract": "Background Although the Notch pathway plays an important role in formation and progression of hepatocellular carcinoma (HCC), few studies have reported the associations"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cam4.7040",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:OQIqNjwGnMcJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=OQIqNjwGnMcJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=14383378165591048761&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:OQIqNjwGnMcJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cam4.7040"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Identification of PIF1 as a Ferroptosis-Related Prognostic Biomarker Correlated with Immune Infiltration in Hepatocellular Carcinoma",
+                "author": [
+                    "F Liu",
+                    "P Yin",
+                    "L Lu",
+                    "J Yao",
+                    "B Jiao"
+                ],
+                "pub_year": "2025",
+                "venue": "Applied Biochemistry and Biotechnology",
+                "abstract": "Hepatocellular carcinoma (HCC) is a primary liver malignancy characterized by high morbidity and mortality. Recently, ferroptosis has been recognized as an important factor in"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://link.springer.com/article/10.1007/s12010-024-05161-5",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:3cPG1vAPuicJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=3cPG1vAPuicJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:3cPG1vAPuicJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Potentially functional genetic variants in ferroptosis‐related CREB3 and GALNT14 genes predict survival of hepatitis B virus‐related hepatocellular carcinoma",
+                "author": [
+                    "S Zhan",
+                    "M Qiu",
+                    "X Wei",
+                    "J Wei",
+                    "L Qin",
+                    "B Jiang"
+                ],
+                "pub_year": "2024",
+                "venue": "Cancer …",
+                "abstract": "Background Ferroptosis is a known crucial player in the development of cancers. However, the effect of single nucleotide polymorphisms (SNPs) in ferroptosis‐related genes on"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cam4.6848",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Rb1wGKnSWxMJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=Rb1wGKnSWxMJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=1394940133302648133&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:Rb1wGKnSWxMJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cam4.6848"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic association of cardiovascular disease related biomarkers with the overall survival of hepatocellular carcinoma: a Mendelian randomization analysis",
+                "author": [
+                    "Q Wen",
+                    "Q Lin",
+                    "P Chen",
+                    "Z Zhou",
+                    "Y Liu"
+                ],
+                "pub_year": "2023",
+                "venue": "American Journal of …",
+                "abstract": "Observational studies have reported associations between circulating biomarkers related to cardiovascular disease and the survival of patients with hepatocellular carcinoma. However"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492132/",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:RBiOxXNjCqQJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=RBiOxXNjCqQJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=11820369520874100804&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:RBiOxXNjCqQJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492132/pdf/ajcr0013-3629.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Polymorphisms rs2074292 of the MAP3K14 Gene and rs1883832 of the CD40 Gene and Breast Cancer in Women in Burkina Faso: A Case‐Control Study",
+                "author": [
+                    "M Savadogo",
+                    "L Traoré",
+                    "AA Zouré"
+                ],
+                "pub_year": "2025",
+                "venue": "Health Science …",
+                "abstract": "Background Aims The leading mammary cancer in Burkina Faso, breast cancer has a variety of origins. In fact, an alteration in the MAP3K14 [GenBank: NC_000017. 11, ID"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/hsr2.71027",
+            "author_id": [
+                "",
+                "",
+                "SIuwkIsAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:uIMAj7TnwvUJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=uIMAj7TnwvUJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:uIMAj7TnwvUJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hsr2.71027"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Involvement of CD40 (rs1883832) and MAP3K14 (rs2074292) Genes Polymorphisms in Hepatitis B Virus Infection in Burkina Faso, West Africa",
+                "author": [
+                    "L Traore",
+                    "N Nignan",
+                    "S Kiemde"
+                ],
+                "pub_year": "2023",
+                "venue": "Journal of …",
+                "abstract": ""
+            },
+            "filled": false,
+            "gsrank": 18,
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:4mgtkcchACIJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=4mgtkcchACIJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=2449995338307430626&as_sdt=1005&sciodt=0,4&hl=en",
+            "url_related_articles": "/scholar?q=related:4mgtkcchACIJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Potentially functional genetic polymorphisms of USP45 and PRFP19 in the NER pathway genes predict HBV-related hepatocellular carcinoma survival",
+                "author": [
+                    "J Wei",
+                    "M Qiu",
+                    "J Cao",
+                    "Z Zhou",
+                    "S Zhan",
+                    "B Jiang",
+                    "L Qin"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "Nucleotide excision repair (NER) is an important DNA damage repair pathway involved in prognosis of cancer. The aim of this study was to investigate the association between"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://assets-eu.researchsquare.com/files/rs-4010378/v1/def286fd-ff98-43b5-be9a-bef5a0d6981b.pdf",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:VOMQLId5H7EJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=VOMQLId5H7EJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:VOMQLId5H7EJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://assets-eu.researchsquare.com/files/rs-4010378/v1/def286fd-ff98-43b5-be9a-bef5a0d6981b.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Genetic variants in NER pathway genes predict hepatitis B virus-related hepatocellular carcinoma survival",
+                "author": [
+                    "J Wei",
+                    "M Qiu",
+                    "Z Zhou",
+                    "S Zhan",
+                    "L Qin",
+                    "Q Lin",
+                    "X Liang"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "Nucleotide excision repair (NER) is an important DNA damage repair pathway involved in prognosis of cancer. The aim of this study was to investigate the association between"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://assets-eu.researchsquare.com/files/rs-3989757/v1/6a267403-c70e-4c65-85a7-a376dc42047b.pdf",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:20e-OYoiA6MJ:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D1005%26sciodt%3D0,4%26cites%3D1074228795556956153%26scipsc%3D&citilm=1&update_op=library_add&info=20e-OYoiA6MJ&ei=IybLaIqFFr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:20e-OYoiA6MJ:scholar.google.com/&scioq=&hl=en&as_sdt=1005&sciodt=0,4",
+            "eprint_url": "https://assets-eu.researchsquare.com/files/rs-3989757/v1/6a267403-c70e-4c65-85a7-a376dc42047b.pdf"
+        }
+    ]
+}

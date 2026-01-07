@@ -1,0 +1,922 @@
+{
+    "Landfill Leachate Treatment by Electrocoagulation and Fiber Filtration: Li et al.": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Treatment of landfill leachate with different techniques: an overview",
+                "author": [
+                    "A Mojiri",
+                    "JL Zhou",
+                    "H Ratnaweera",
+                    "A Ohashi",
+                    "N Ozaki"
+                ],
+                "pub_year": "2021",
+                "venue": "Water …",
+                "abstract": "Landfill leachate is characterised by high chemical and biological oxygen demand and generally consists of undesirable substances such as organic and inorganic contaminants"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://iwaponline.com/jwrd/article-abstract/11/1/66/78524",
+            "author_id": [
+                "LshU8J4AAAAJ",
+                "lLYHCYkAAAAJ",
+                "boEL40oAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:wLBUHX9lEuwJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=wLBUHX9lEuwJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 189,
+            "citedby_url": "/scholar?cites=17010770339159126208&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:wLBUHX9lEuwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://iwaponline.com/jwrd/article-pdf/11/1/66/842323/jwrd0110066.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Combined landfill leachate treatment methods: an overview",
+                "author": [
+                    "S Babaei",
+                    "MR Sabour"
+                ],
+                "pub_year": "2021",
+                "venue": "… Science and Pollution …",
+                "abstract": "Landfill leachate is commonly heavily contaminated and consists of high amount of organic compounds, inorganic salts, toxic gases, halogenated hydrocarbons, and heavy metals that"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://link.springer.com/article/10.1007/s11356-021-16358-0",
+            "author_id": [
+                "",
+                "a2PDbYoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:LsegbNITFHcJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=LsegbNITFHcJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 67,
+            "citedby_url": "/scholar?cites=8580504984534173486&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:LsegbNITFHcJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Optimization of saline wastewater treatment using electrochemical oxidation process: prediction by RSM method",
+                "author": [
+                    "M Darvishmotevalli",
+                    "A Zarei",
+                    "M Moradnia"
+                ],
+                "pub_year": "2019",
+                "venue": "MethodsX",
+                "abstract": "Response surface methodology (RSM) was applied to find the optimum parameters for COD and TOC removal from saline wastewaters using electrochemical oxidation process. The"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2215016119300603",
+            "author_id": [
+                "-1_4wuEAAAAJ",
+                "umFbQOEAAAAJ",
+                "zCoAxTQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:WRXQYFTS_A8J:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=WRXQYFTS_A8J&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 167,
+            "citedby_url": "/scholar?cites=1152026864543339865&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:WRXQYFTS_A8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S2215016119300603"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "An extensive analysis of combined processes for landfill leachate treatment",
+                "author": [
+                    "A Jamrah",
+                    "TM AL-Zghoul",
+                    "Z Al-Qodah"
+                ],
+                "pub_year": "2024",
+                "venue": "Water",
+                "abstract": "Sanitary landfilling is the predominant process for solid urban waste disposal, but it generates leachate that poses environmental, economic, and social concerns. Landfill"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.mdpi.com/2073-4441/16/12/1640?utm_source=releaseissue&utm_medium=email&utm_campaign=releaseissue_water&utm_term=titlelink18&recipient=aguadoc@gmail.com&subject=Water%2C%20Volume%2016%2C%20Issue%2012%20%28June-2%202024%29%20Table%20of%20Contents&campaign=ReleaseIssue",
+            "author_id": [
+                "nJ2e_G4AAAAJ",
+                "",
+                "TT6wWisAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:YCWth2J1LFwJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=YCWth2J1LFwJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 23,
+            "citedby_url": "/scholar?cites=6641812616508155232&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:YCWth2J1LFwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-4441/16/12/1640?utm_source=releaseissue&utm_medium=email&utm_campaign=releaseissue_water&utm_term=titlelink18&recipient=aguadoc@gmail.com&subject=Water%2C%20Volume%2016%2C%20Issue%2012%20%28June-2%202024%29%20Table%20of%20Contents&campaign=ReleaseIssue"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Sustainable municipal landfill leachate management: Current practices, challenges, and future directions",
+                "author": [
+                    "CA Igwegbe",
+                    "EA López-Maldonado"
+                ],
+                "pub_year": "2024",
+                "venue": "Desalination and Water …",
+                "abstract": "Landfill leachate, a complex and hazardous liquid waste, poses significant environmental and public health challenges due to its diverse composition and potential for contamination"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1944398624161188",
+            "author_id": [
+                "t7zcOA4AAAAJ",
+                "bwuiLhAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:UDEteI4yek8J:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=UDEteI4yek8J&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 23,
+            "citedby_url": "/scholar?cites=5726945463637979472&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:UDEteI4yek8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S1944398624161188"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Landfill leachate has multiple negative impacts on soil health indicators in Hyrcanian forest, northern Iran",
+                "author": [
+                    "Y Kooch",
+                    "A Nouraei",
+                    "K Haghverdi",
+                    "S Kolb"
+                ],
+                "pub_year": "2023",
+                "venue": "Science of The Total …",
+                "abstract": "The storage of municipal solid wastes in unengineered landfills poses a severe threat to soil functions and health. Wastes seriously threaten human health and the terrestrial ecosystem"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0048969723049665",
+            "author_id": [
+                "UB-kHBcAAAAJ",
+                "03xaAVcAAAAJ",
+                "OElg2KoAAAAJ",
+                "nTUGclQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:I0-pt-BQLFIJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=I0-pt-BQLFIJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 23,
+            "citedby_url": "/scholar?cites=5921196536169582371&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:I0-pt-BQLFIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A review on the landfill leachate treatment technologies and application prospects of three-dimensional electrode technology",
+                "author": [
+                    "D Yu",
+                    "Y Pei",
+                    "Z Ji",
+                    "X He",
+                    "Z Yao"
+                ],
+                "pub_year": "2022",
+                "venue": "Chemosphere",
+                "abstract": "With the expansion of urbanisation, the total amount of solid waste produced by urban residents has been increasing, and the problem of municipal solid waste disposal has also"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653521033671",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:IjvRNWlvKPwJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=IjvRNWlvKPwJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 53,
+            "citedby_url": "/scholar?cites=18169895194291419938&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:IjvRNWlvKPwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Optimizing total ammonia–nitrogen concentration for enhanced microbial fuel cell performance in landfill leachate treatment: a bibliometric analysis and future …",
+                "author": [
+                    "A Ishaq",
+                    "MIM Said",
+                    "SB Azman",
+                    "MF Abdulwahab"
+                ],
+                "pub_year": "2023",
+                "venue": "… Science and Pollution …",
+                "abstract": "Untreated landfill leachate can harm the environment and human health due to its organic debris, heavy metals, and nitrogen molecules like ammonia. Microbial fuel cells (MFCs)"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://link.springer.com/article/10.1007/s11356-023-28580-z",
+            "author_id": [
+                "VRdvqrQAAAAJ",
+                "McUpvPgAAAAJ",
+                "PasFsKYAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:LKsk3moGDXkJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=LKsk3moGDXkJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 16,
+            "citedby_url": "/scholar?cites=8722635109349763884&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:LKsk3moGDXkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://link.springer.com/content/pdf/10.1007/s11356-023-28580-z.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Treatment of mature landfill leachate by electrocoagulation followed by Fenton or UVA-LED photo-Fenton processes",
+                "author": [
+                    "J Tejera",
+                    "D Hermosilla",
+                    "A Gascó",
+                    "R Miranda"
+                ],
+                "pub_year": "2021",
+                "venue": "Journal of the Taiwan …",
+                "abstract": "The main objective of this study is to optimize a two-step treatment for mature landfill leachate consisting of electrocoagulation (EC) followed by Fenton or UVA-LED photo"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1876107021000791",
+            "author_id": [
+                "",
+                "c-0EzGMAAAAJ",
+                "DV7EzYoAAAAJ",
+                "qFCOmMwAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:zijjlwdiNSgJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=zijjlwdiNSgJ&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 44,
+            "citedby_url": "/scholar?cites=2897329720035322062&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:zijjlwdiNSgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S1876107021000791"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Reduction of reagent requirements and sludge generation in Fenton's oxidation of landfill leachate by synergistically incorporating forward osmosis and humic acid …",
+                "author": [
+                    "SM Iskander",
+                    "JT Novak",
+                    "Z He"
+                ],
+                "pub_year": "2019",
+                "venue": "Water Research",
+                "abstract": "Applications of Fenton's oxidation of landfill leachate is limited by both high reagent requirements and a large amount of sludge generation. To address those issues, forward"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0043135418310431",
+            "author_id": [
+                "JkG_9dAAAAAJ",
+                "IZPamgMAAAAJ",
+                "bWOQjSIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:VQoR7LGAKx4J:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=VQoR7LGAKx4J&ei=PSXLaL4RpNaJ6g--9aTxBw&json=",
+            "num_citations": 69,
+            "citedby_url": "/scholar?cites=2173972746794502741&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:VQoR7LGAKx4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "LCA of disposal practices for arsenic-bearing iron oxides reveals the need for advanced arsenic recovery",
+                "author": [
+                    "CM Van Genuchten",
+                    "TR Etmannski"
+                ],
+                "pub_year": "2022",
+                "venue": "Environmental …",
+                "abstract": "Iron (Fe)-based groundwater treatment removes carcinogenic arsenic (As) effectively but generates toxic As-rich Fe oxide water treatment residuals (As WTRs) that must be managed"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c05417",
+            "author_id": [
+                "HzM4h5wAAAAJ",
+                "qKiETicAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:7JLTTioOMrEJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=7JLTTioOMrEJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 18,
+            "citedby_url": "/scholar?cites=12768283468422681324&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:7JLTTioOMrEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.2c05417"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Selection of the activated carbon type for the treatment of landfill leachate by fenton-adsorption process",
+                "author": [
+                    "L San-Pedro",
+                    "R Méndez-Novelo",
+                    "E Hernández-Núñez"
+                ],
+                "pub_year": "2020",
+                "venue": "Molecules",
+                "abstract": "Sanitary landfill leachates usually have characteristics that depend on the region where they are generated and according to the age of the landfill, which is why a unique treatment for"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://www.mdpi.com/1420-3049/25/13/3023",
+            "author_id": [
+                "sBON9pcAAAAJ",
+                "K2tt-AoAAAAJ",
+                "XF8XKN8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:5b-QO9wr9pEJ:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=5b-QO9wr9pEJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 33,
+            "citedby_url": "/scholar?cites=10517642204662513637&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:5b-QO9wr9pEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/1420-3049/25/13/3023"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Vadose zone perspectives in global arsenic research: A review and future opportunities",
+                "author": [
+                    "CM Van Genuchten",
+                    "K Wang"
+                ],
+                "pub_year": "2024",
+                "venue": "Vadose Zone …",
+                "abstract": "Few contaminants have been linked to more devastating human health and environmental impacts than carcinogenic arsenic (As). Geogenic As contamination of groundwater used as"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/vzj2.20313",
+            "author_id": [
+                "HzM4h5wAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:o7unUQ8w4VoJ:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=o7unUQ8w4VoJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=6548568175526001571&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:o7unUQ8w4VoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://acsess.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/vzj2.20313"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "An environmentally friendly technology of metal fiber bag filter to purify dust-laden airflow",
+                "author": [
+                    "M Zhang",
+                    "W Qin",
+                    "X Ma",
+                    "A Liu",
+                    "C Yan",
+                    "P Li",
+                    "M Huang"
+                ],
+                "pub_year": "2022",
+                "venue": "Atmosphere",
+                "abstract": "Over the past decades, China has suffered from negative environmental impacts from distempered dust-laden airflow-purification activities. After a decade of effort, dust-laden"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://www.mdpi.com/2073-4433/13/3/485",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:gqSHkPBnRQkJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=gqSHkPBnRQkJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=668054402649007234&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:gqSHkPBnRQkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-4433/13/3/485"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Electroflotation treatment of stabilized landfill leachate using titanium-based electrode",
+                "author": [
+                    "AMH Shadi",
+                    "MA Kamaruddin",
+                    "NM Niza"
+                ],
+                "pub_year": "2021",
+                "venue": "International Journal of …",
+                "abstract": "Landfill leachate is one of the most obstinate wastewaters to be treated due to its toxic organic and inorganic pollutants. The landfill leachate must be treated prior to discharge into"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://link.springer.com/article/10.1007/s13762-020-03005-3",
+            "author_id": [
+                "QnrluXgAAAAJ",
+                "fgov_JoAAAAJ",
+                "pGuzZB0AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:nqlUkNOX-3cJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=nqlUkNOX-3cJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 15,
+            "citedby_url": "/scholar?cites=8645670844583160222&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:nqlUkNOX-3cJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Abdubaki-Shadi/publication/346441532_Electroflotation_treatment_of_stabilized_landfill_leachate_using_titanium-based_electrode/links/6046e7414585154e8c87819f/Electroflotation-treatment-of-stabilized-landfill-leachate-using-titanium-based-electrode.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Pre-treatment of landfill leachate by biochar for the reduction of chemical oxygen demand: The effect of treatment time, temperature and biochar dose",
+                "author": [
+                    "S Akay"
+                ],
+                "pub_year": "2021",
+                "venue": "Journal of the Iranian Chemical Society",
+                "abstract": "Landfill leachate is the liquid formed by the decomposition of waste in the landfill and infiltration of water through that waste. It contains high concentrations of ammonia and"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://link.springer.com/article/10.1007/s13738-020-02145-0",
+            "author_id": [
+                "bV039MUAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:kLLxEnqjcVAJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=kLLxEnqjcVAJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=5796593940101706384&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:kLLxEnqjcVAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://acikerisim.aksaray.edu.tr/server/api/core/bitstreams/0ad8bd06-dd51-4565-8463-7226371ef309/content"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Treatment of landfill leachate from Fez City by combined Fenton and adsorption processes using Moroccan bentonite clay",
+                "author": [
+                    "I El Mrabet",
+                    "M Benzina",
+                    "H Zaitan"
+                ],
+                "pub_year": "2021",
+                "venue": "Desalination and Water Treatment",
+                "abstract": "This work deals with the study of the feasibility of landfill leachate treatment (Fez city, Morocco), using sequential processes combining Fenton and adsorption onto natural local"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1944398624087435",
+            "author_id": [
+                "lgObFlsAAAAJ",
+                "",
+                "-SUwkWQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ijeeb4QsR9AJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=ijeeb4QsR9AJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=15008013230555412362&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ijeeb4QsR9AJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S1944398624087435/pdf?md5=16b03930f6b1ec0aee14efd55d1db9e9&pid=1-s2.0-S1944398624087435-main.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The evolution patterns of temperature, pH, and voltage during the removal of chemical oxygen demand from a landfill leachate using electrocoagulation under …",
+                "author": [
+                    "P Rafiee",
+                    "M Hosseini",
+                    "S Ebrahimi"
+                ],
+                "pub_year": "2020",
+                "venue": "Reaction Kinetics, Mechanisms and …",
+                "abstract": "In this study, electrocoagulation was evaluated for landfill leachate as a complex wastewater. Effects of all significant parameters including inter-electrode gap, current"
+            },
+            "filled": false,
+            "gsrank": 18,
+            "pub_url": "https://link.springer.com/article/10.1007/s11144-020-01846-0",
+            "author_id": [
+                "khZy7KMAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:0dYpEMKBuuYJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=0dYpEMKBuuYJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 15,
+            "citedby_url": "/scholar?cites=16625743644886423249&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:0dYpEMKBuuYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pure.tudelft.nl/ws/portalfiles/portal/83331285/The_evolution_patterns_of_temperature_pH_Sirous_Ebrahimi.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Harnessing Cu-SiO₂ nano-catalysts for electrochemical chloride treatment in Eshidiya Mine Wastewater, Jordan",
+                "author": [
+                    "M Al-Hwaiti",
+                    "HA Aziz",
+                    "MA Ahmad"
+                ],
+                "pub_year": "2025",
+                "venue": "… Science and Pollution …",
+                "abstract": "This study aims to develop new technology concepts using Cu-SiO2 nano-catalyst electrodes for treating industrial mine wastewater by reducing chlorine ions present in the"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://link.springer.com/article/10.1007/s11356-025-36479-0",
+            "author_id": [
+                "Sq-NQhIAAAAJ",
+                "",
+                "ykDX984AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:aGa6BvZTM3sJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=aGa6BvZTM3sJ&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:aGa6BvZTM3sJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Development of hybrid systems by integrating an adsorption process with natural zeolite and/or palygorskite into the electrocoagulation treatment of sanitary …",
+                "author": [
+                    "C Genethliou",
+                    "IE Triantaphyllidou",
+                    "D Chatzitheodorou"
+                ],
+                "pub_year": "2023",
+                "venue": "Sustainability",
+                "abstract": "The effectiveness of a hybrid approach comprising electrocoagulation (EC) and adsorption (AD)(using natural zeolite and/or palygorskite) processes to treat raw sanitary landfill"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://www.mdpi.com/2071-1050/15/10/8344",
+            "author_id": [
+                "md9E8GEAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Vrb_d8WzeW0J:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=Vrb_d8WzeW0J&ei=QiXLaLP2B9XSieoPr9LxOQ&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=7888533883019310678&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Vrb_d8WzeW0J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2071-1050/15/10/8344"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A review of promising electrocoagulation technology for the treatment of wastewater",
+                "author": [
+                    "MA Sadik"
+                ],
+                "pub_year": "2018",
+                "venue": "Advances in Chemical Engineering and …",
+                "abstract": ""
+            },
+            "filled": false,
+            "gsrank": 21,
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Ro1oMYqLlTQJ:scholar.google.com/&output=cite&scirp=20&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=Ro1oMYqLlTQJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 18,
+            "citedby_url": "/scholar?cites=3789088087152823622&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Ro1oMYqLlTQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Comparative Study on the Treatment of Landfill Leachate by Coagulation and Electrocoagulation Processes.",
+                "author": [
+                    "C Ramprasad",
+                    "K Sona",
+                    "M Afridhi",
+                    "R Kumar"
+                ],
+                "pub_year": "2019",
+                "venue": "Nature Environment & …",
+                "abstract": "Landfill leachate is a complex mixture of organic and inorganic compounds and their concentration level highly depends on the type of waste dumped, age of the landfill, etc. Last"
+            },
+            "filled": false,
+            "gsrank": 22,
+            "pub_url": "http://www.neptjournal.com/upload-images/NL-69-18-(16)-B-3588.pdf",
+            "author_id": [
+                "ADlAA5QAAAAJ",
+                "",
+                "",
+                "zra0Jh8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:2V8OPXV5emcJ:scholar.google.com/&output=cite&scirp=21&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=2V8OPXV5emcJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=7456405677507764185&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:2V8OPXV5emcJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "http://www.neptjournal.com/upload-images/NL-69-18-(16)-B-3588.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Technologies for Treatment of Landfill Leachate: A Brief Review",
+                "author": [
+                    "B Parida",
+                    "AK Dash",
+                    "AK Verma"
+                ],
+                "pub_year": "2023",
+                "venue": "Recent Innovations in Chemical …",
+                "abstract": "Landfill leachate contains organic compounds like amines, ketones, carboxylic acid, alcohols, aldehydes, phenols, phosphates and inorganic pollutants such as ammonia"
+            },
+            "filled": false,
+            "gsrank": 23,
+            "pub_url": "https://www.benthamdirect.com/content/journals/rice/10.2174/0124055204276847231013040437",
+            "author_id": [
+                "",
+                "",
+                "1QOqMhYAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:AsZVpdLbU3YJ:scholar.google.com/&output=cite&scirp=22&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=AsZVpdLbU3YJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=8526400217305957890&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:AsZVpdLbU3YJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Study on the permeability of modified bentonite slurry in landfill",
+                "author": [
+                    "Z Zhang",
+                    "G Dai",
+                    "Y Sheng"
+                ],
+                "pub_year": "2020",
+                "venue": "Advances in Materials Science and …",
+                "abstract": "The impermeability of cutoff wall is one of the most important factors affecting the life of landfill. Hence, we used sodium carboxymethyl cellulose to modify bentonite and developed"
+            },
+            "filled": false,
+            "gsrank": 24,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2020/8970270",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xGrG5SY67woJ:scholar.google.com/&output=cite&scirp=23&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=xGrG5SY67woJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 7,
+            "citedby_url": "/scholar?cites=787912398551280324&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:xGrG5SY67woJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2020/8970270"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Treatment of a distillery wastewater in a bipolar-mode electrocoagulation system: performance evaluation and kinetic analysis",
+                "author": [
+                    "M Damaraju",
+                    "R Muraki",
+                    "D Bhattacharyya"
+                ],
+                "pub_year": "2019",
+                "venue": "International Journal of …",
+                "abstract": "This work investigates the performance of a bipolar mode electro coagulation system with multiple electrodes. The objective is to remove recalcitrant total organic carbon (TOC) and"
+            },
+            "filled": false,
+            "gsrank": 25,
+            "pub_url": "https://link.springer.com/article/10.1007/s40999-019-00448-9",
+            "author_id": [
+                "",
+                "",
+                "g-8YuysAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ngy7hWlHChgJ:scholar.google.com/&output=cite&scirp=24&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=ngy7hWlHChgJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 7,
+            "citedby_url": "/scholar?cites=1732275525218143390&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ngy7hWlHChgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Leachate treatment via electrocoagulation–coal‐based powdered activated carbon process: Efficiencies, mechanisms, kinetics, and costs",
+                "author": [
+                    "A Ogedey",
+                    "E Oguz"
+                ],
+                "pub_year": "2024",
+                "venue": "Water Environment Research",
+                "abstract": "This study aims to improve COD, NH3‐N, and turbidity removal from Bingöl's leachate using a single‐reactor integrated electrocoagulation (EC)–coal‐based powdered activated carbon"
+            },
+            "filled": false,
+            "gsrank": 26,
+            "pub_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/wer.11060",
+            "author_id": [
+                "",
+                "WFTpHQ4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Bzq2N0tAkekJ:scholar.google.com/&output=cite&scirp=25&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=Bzq2N0tAkekJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Bzq2N0tAkekJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wer.11060"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Rapid decomposition method of landfill leachate in recycling stations",
+                "author": [
+                    "X Zhan",
+                    "Z Chen",
+                    "P Zhao"
+                ],
+                "pub_year": "2019",
+                "venue": "Journal of Environmental Biology",
+                "abstract": "Landfill leachate is a highly concentrated organic wastewater that is formed by filtering out or decomposing the garbage after landfill operation and natural precipitation (Zolfaghari et al"
+            },
+            "filled": false,
+            "gsrank": 27,
+            "pub_url": "http://www.jeb.co.in/journal_issues/201905_may19_spl/paper_07.pdf",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:6suPfCsa03sJ:scholar.google.com/&output=cite&scirp=26&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=6suPfCsa03sJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=8922504060826799082&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:6suPfCsa03sJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "http://www.jeb.co.in/journal_issues/201905_may19_spl/paper_07.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Turbidity Removal from a Model Solution by Continuous Mode Electrocoagulation and Evaluation of Energy Consumption",
+                "author": [
+                    "MVC Tello",
+                    "GER Mendoza",
+                    "OJ Rodriguez"
+                ],
+                "pub_year": "2023",
+                "venue": "International …",
+                "abstract": ": The purpose of the research has been the construction of a new electrocoagulation (EC) equipment and its technical evaluation in the treatment of a model"
+            },
+            "filled": false,
+            "gsrank": 28,
+            "pub_url": "https://www.researchgate.net/profile/Vanessa-Cuba-Tello/publication/373375289_Turbidity_Removal_from_a_Model_Solution_by_Continuous_Mode_Electrocoagulation_and_Evaluation_of_Energy_Consumption/links/679c95d7207c0c20fa6b0d04/Turbidity-Removal-from-a-Model-Solution-by-Continuous-Mode-Electrocoagulation-and-Evaluation-of-Energy-Consumption.pdf",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:hVlxD-Cwbb8J:scholar.google.com/&output=cite&scirp=27&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=hVlxD-Cwbb8J&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=13793875710083946885&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:hVlxD-Cwbb8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Vanessa-Cuba-Tello/publication/373375289_Turbidity_Removal_from_a_Model_Solution_by_Continuous_Mode_Electrocoagulation_and_Evaluation_of_Energy_Consumption/links/679c95d7207c0c20fa6b0d04/Turbidity-Removal-from-a-Model-Solution-by-Continuous-Mode-Electrocoagulation-and-Evaluation-of-Energy-Consumption.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "REMOVAL OF ARSENIC FROM LANDFILL LEACHATE BY NATURAL SOIL ADSORPTION FOR POTENTIAL USE AS A PERMEABLE REACTIVE BARRIER",
+                "author": [
+                    "M HUSSEIN"
+                ],
+                "pub_year": "2022",
+                "venue": "NA",
+                "abstract": "Landfills poses a potential threat to human health and environment due to detrimental effects of toxic pollutants. Leachate is one of the most serious environmental hazards"
+            },
+            "filled": false,
+            "gsrank": 29,
+            "pub_url": "http://eprints.utm.my/100368/1/MunirahHusseinPMJIIT2022.pdf",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Dqb40z_qn7QJ:scholar.google.com/&output=cite&scirp=28&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=Dqb40z_qn7QJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Dqb40z_qn7QJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "http://eprints.utm.my/100368/1/MunirahHusseinPMJIIT2022.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Diffusion tensor imaging findings diagnosis for patients with chronic kidney disease",
+                "author": [
+                    "H Liu",
+                    "D Gao",
+                    "Y Sun",
+                    "F Tang",
+                    "M Hu",
+                    "H Li"
+                ],
+                "pub_year": "2020",
+                "venue": "NA",
+                "abstract": "Background Chronic kidney disease (CKD) can lead to systemic inflammatory responses and other cardiovascular disease. Diffusion tensor imaging findings generated by"
+            },
+            "filled": false,
+            "gsrank": 30,
+            "pub_url": "https://www.researchsquare.com/article/rs-43545/latest",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:u7uEetimNvwJ:scholar.google.com/&output=cite&scirp=29&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=u7uEetimNvwJ&ei=XiXLaIrKHp3XieoPyouG-QE&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=18173896794998881211&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:u7uEetimNvwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchsquare.com/article/rs-43545/latest.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "SIZINTI SULARININ ELEKTROKOAGÜLASYON YÖNTEMİ İLE ARITILABİLİRLİĞİNİN İNCELENMESİ",
+                "author": [
+                    "F UYAR"
+                ],
+                "venue": "NA",
+                "pub_year": "NA",
+                "abstract": ""
+            },
+            "filled": false,
+            "gsrank": 31,
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:R04iSgpcOfkJ:scholar.google.com/&output=cite&scirp=30&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D30%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=R04iSgpcOfkJ&ei=diXLaIK7EfrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:R04iSgpcOfkJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Corrected Proof",
+                "author": [
+                    "A Mojiri",
+                    "JL Zhou",
+                    "H Ratnaweera",
+                    "A Ohashi",
+                    "N Ozaki"
+                ],
+                "venue": "NA",
+                "pub_year": "NA",
+                "abstract": ""
+            },
+            "filled": false,
+            "gsrank": 32,
+            "author_id": [
+                "",
+                "lLYHCYkAAAAJ",
+                "boEL40oAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:HIzi_9kEm5YJ:scholar.google.com/&output=cite&scirp=31&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D30%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D6365027053588539690%26scipsc%3D&citilm=1&update_op=library_add&info=HIzi_9kEm5YJ&ei=diXLaIK7EfrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:HIzi_9kEm5YJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        }
+    ]
+}

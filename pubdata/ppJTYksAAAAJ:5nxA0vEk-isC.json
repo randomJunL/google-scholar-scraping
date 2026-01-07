@@ -1,0 +1,692 @@
+{
+    "Effect of solution chemistry on the transport of short-chain and long-chain perfluoroalkyl carboxylic acids (PFCAs) in saturated porous media": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Fate, distribution, and transport dynamics of Per-and Polyfluoroalkyl Substances (PFASs) in the environment",
+                "author": [
+                    "MS Alam",
+                    "A Abbasi",
+                    "G Chen"
+                ],
+                "pub_year": "2024",
+                "venue": "Journal of Environmental Management",
+                "abstract": "Per-and Polyfluoroalkyl Substances (PFASs) are persistent organic pollutants with significant environmental and health impacts due to their widespread occurrence"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0301479724031499",
+            "author_id": [
+                "9r-8sL8AAAAJ",
+                "DDdAMfYAAAAJ",
+                "Pb56-Q8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:_ffT5_gPV1YJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=_ffT5_gPV1YJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 13,
+            "citedby_url": "/scholar?cites=6221458971951364093&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:_ffT5_gPV1YJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effect of physicochemical parameters on the occurrence of per-and polyfluoroalkyl substances (PFAS) in aquatic environment",
+                "author": [
+                    "CR Ohoro",
+                    "JF Amaku",
+                    "J Conradie",
+                    "C Olisah"
+                ],
+                "pub_year": "2024",
+                "venue": "Marine Pollution …",
+                "abstract": "Perfluoroalkyl substances (PFAS) and their distribution in aquatic environments have been studied extensively, but more information is needed to link these occurrences to their"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0025326X24010178",
+            "author_id": [
+                "62r36OEAAAAJ",
+                "FcMT5_IAAAAJ",
+                "hDqy53AAAAAJ",
+                "ayBdF_0AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Peskin7-7TsJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=Peskin7-7TsJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=4318387437155183421&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:Peskin7-7TsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0025326X24010178"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "PFAS in Nigeria: Identifying data gaps that hinder assessments of ecotoxicological and human health impacts",
+                "author": [
+                    "KN Kikanme",
+                    "NM Dennis",
+                    "OF Orikpete",
+                    "DRE Ewim"
+                ],
+                "pub_year": "2024",
+                "venue": "Heliyon",
+                "abstract": "This review examines the extensive use and environmental consequences of Per-and Polyfluoroalkyl Substances (PFAS) on a global scale, specifically emphasizing their"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.cell.com/heliyon/fulltext/S2405-8440(24)05953-X",
+            "author_id": [
+                "li5zgO0AAAAJ",
+                "pFr16C0AAAAJ",
+                "lGBGM7MAAAAJ",
+                "6Qc2ItoAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:_dzn6O3jv4AJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=_dzn6O3jv4AJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 22,
+            "citedby_url": "/scholar?cites=9277384368360774909&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:_dzn6O3jv4AJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.cell.com/heliyon/pdf/S2405-8440(24)05953-X.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "In Situ Insight into the Availability and Desorption Kinetics of Per- and Polyfluoroalkyl Substances in Soils with Diffusive Gradients in Thin Films",
+                "author": [
+                    "YR Huang",
+                    "SS Liu",
+                    "JX Zi",
+                    "SM Cheng",
+                    "J Li"
+                ],
+                "pub_year": "2023",
+                "venue": "Environmental …",
+                "abstract": "The physicochemical exchange dynamics between the solid and solution phases of per-and polyfluoroalkyl substances (PFAS) in soils needs to be better understood. This study"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c09348",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:0nd6RXW3XkUJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=0nd6RXW3XkUJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 25,
+            "citedby_url": "/scholar?cites=4998634350732539858&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:0nd6RXW3XkUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "PFASs in soil: how they threaten human health through multiple pathways and whether they are receiving adequate concern",
+                "author": [
+                    "Y Xing",
+                    "Q Li",
+                    "X Chen",
+                    "B Huang",
+                    "L Ji"
+                ],
+                "pub_year": "2023",
+                "venue": "Journal of agricultural …",
+                "abstract": "Per-and polyfluoroalkyl substances (PFASs) have been mass-produced and widely applied in consumer and industrial products, resulting in their widespread presence in the"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.jafc.2c06283",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xaDZ-k8_XxAJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=xaDZ-k8_XxAJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 32,
+            "citedby_url": "/scholar?cites=1179731240137892037&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:xaDZ-k8_XxAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Associations of cord plasma per-and polyfluoroakyl substances (PFAS) with neonatal and child body composition and adiposity: The GUSTO study",
+                "author": [
+                    "LW Chen",
+                    "S Ng",
+                    "MT Tint",
+                    "N Michael"
+                ],
+                "pub_year": "2024",
+                "venue": "Environment …",
+                "abstract": "Background The influence of prenatal exposure to per-and poly-fluoroalkyl substances (PFAS) on birth size and offspring adiposity is unclear, especially for the newer, shorter"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S016041202300613X",
+            "author_id": [
+                "PhAXzewAAAAJ",
+                "",
+                "",
+                "ng4_i-wAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xOtzHItwBREJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=xOtzHItwBREJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 15,
+            "citedby_url": "/scholar?cites=1226510216308452292&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:xOtzHItwBREJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S016041202300613X"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The complex effect of DOM on PFOA and PFOS transport: Considering the interference of solution ionic strength and cation type",
+                "author": [
+                    "Y Xing",
+                    "Q Li",
+                    "B Huang",
+                    "X Chen",
+                    "L Ji",
+                    "X Fu"
+                ],
+                "pub_year": "2022",
+                "venue": "Journal of …",
+                "abstract": "The transport behavior of perfluorooctanoic acid (PFOA) and perfluorooctane sulfonate (PFOS) in porous media controls their final environmental fate and risk. Current work used"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2213343722014920",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:unhW0rJ37UAJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=unhW0rJ37UAJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 31,
+            "citedby_url": "/scholar?cites=4678527197824579770&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:unhW0rJ37UAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "PFAS occurrence and distribution in yard waste compost indicate potential volatile loss, downward migration, and transformation",
+                "author": [
+                    "B Saha",
+                    "M Ateia",
+                    "S Fernando",
+                    "J Xu"
+                ],
+                "pub_year": "2024",
+                "venue": "… Science: Processes & …",
+                "abstract": "We discovered high concentrations of PFAS (18.53±1.5 μg kg− 1) in yard waste compost, a compost type widely acceptable to the public. Seventeen out of forty targeted PFAS"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://pubs.rsc.org/en/content/articlehtml/2024/em/d3em00538k",
+            "author_id": [
+                "1ICu01wAAAAJ",
+                "Ss5MnZUAAAAJ",
+                "5g0aanQAAAAJ",
+                "7fwmdh0AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:AtSkyuj3XW8J:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=AtSkyuj3XW8J&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=8024842690248365058&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:AtSkyuj3XW8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.rsc.org/zh-hans/content/articlepdf/2024/em/d3em00538k"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Mobilization of poly-and perfluoroalkyl substances (PFAS) from heterogeneous soils: Desorption by ethanol/xanthan gum mixture",
+                "author": [
+                    "A Batikh",
+                    "S Colombano",
+                    "M Cochennec"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Hazardous …",
+                "abstract": "Remediating soils contaminated by per-and polyfluoroalkyl substances (PFAS) is a challenging task due to the unique properties of these compounds, such as variable"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0304389424030759",
+            "author_id": [
+                "r-yKvEUAAAAJ",
+                "0qHo5okAAAAJ",
+                "0aDN7i8AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:DVg8S5JlMbAJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=DVg8S5JlMbAJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=12696040503536015373&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:DVg8S5JlMbAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0304389424030759"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Effects of ionic strength, cation type and pH on the cotransport of microplastics with PFOA in saturated porous media",
+                "author": [
+                    "X Zhang",
+                    "L Wu",
+                    "X Han",
+                    "Y Shi",
+                    "J Huang",
+                    "B Ding"
+                ],
+                "pub_year": "2025",
+                "venue": "Chemosphere",
+                "abstract": "Both perfluorooctanoic acid (PFOA) and polystyrene microplastics (PS-MPs) are emerging contaminants commonly found in aqueous environments. In co-contaminated areas, MPs"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0045653524028509",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:efy9WbvRl_kJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=efy9WbvRl_kJ&ei=pCXLaNrkOeKIieoPyO618QE&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=17985074239522077817&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:efy9WbvRl_kJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4958299"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Impacts of divalent cations (Mg2+ and Ca2+) on PFAS bioaccumulation in freshwater macroinvertebrates representing different foraging modes",
+                "author": [
+                    "AJ Lewis",
+                    "X Yun",
+                    "MG Lewis",
+                    "ER McKenzie"
+                ],
+                "pub_year": "2023",
+                "venue": "Environmental …",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) have extensively contaminated freshwater aquatic ecosystems where they can be transported in water and partition to sediment and"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0269749123009405",
+            "author_id": [
+                "kZR7VuYAAAAJ",
+                "OxSWeZoAAAAJ",
+                "",
+                "8nYDS9MAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:GqUgihdwyzsJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=GqUgihdwyzsJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 17,
+            "citedby_url": "/scholar?cites=4308660714913965338&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:GqUgihdwyzsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/am/pii/S0269749123009405"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Emerging Nanomaterials for Per-and Polyfluorinated Substances Detection–A Review",
+                "author": [
+                    "AM Parambil",
+                    "E Priyadarshini",
+                    "S Paul"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of Materials …",
+                "abstract": "Per-and poly-fluoroalkyl substances (PFAS) are manmade chemicals that are extensively used in a wide range of industrial and consumer applications owing to their extraordinary"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://pubs.rsc.org/en/content/articlehtml/2025/ta/d4ta07045c",
+            "author_id": [
+                "d_IMI80AAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:GqWU8YEwLN4J:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=GqWU8YEwLN4J&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 5,
+            "citedby_url": "/scholar?cites=16009224110057235738&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:GqWU8YEwLN4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pubs.rsc.org/en/content/articlepdf/2025/ta/d4ta07045c"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Occurrence of Per-and Polyfluoroalkyl Substances (PFAS) in Potable Groundwater near Military Bases in South Korea",
+                "author": [
+                    "Y Kim",
+                    "A Cho",
+                    "YE Seo",
+                    "Y Kho"
+                ],
+                "pub_year": "2025",
+                "venue": "Environmental Science & …",
+                "abstract": "Aqueous film-forming foam (AFFF) has been identified as a major source of per-and polyfluoroalkyl substances (PFAS) contamination in the environment. We assessed the"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://pubs.acs.org/doi/abs/10.1021/acs.estlett.5c00105",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ueHHTs29Cx4J:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=ueHHTs29Cx4J&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=2165032735369322937&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ueHHTs29Cx4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Per-and Polyfluoroalkyl Substances (PFAS) Contamination in Agriculture and Its Potential Conflict with Circular Economy",
+                "author": [
+                    "MA Islam",
+                    "MI Parvin",
+                    "C Nguyen",
+                    "MR Alam"
+                ],
+                "pub_year": "2025",
+                "venue": "Environmental …",
+                "abstract": "This review explores the contamination of agricultural systems by Per-and Polyfluoroalkyl Substances (PFAS) and its potential conflict with circular economy principles. PFAS"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0269749125014095",
+            "author_id": [
+                "JbUa5_AAAAAJ",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:GyFvuoPdwO8J:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=GyFvuoPdwO8J&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:GyFvuoPdwO8J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S0269749125014095"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The transportation and driven mechanisms of per-and polyfluoroalkyl substances (PFAS) in various saline vadose environments",
+                "author": [
+                    "L Yue",
+                    "J Xingchun",
+                    "Y Huifeng",
+                    "S Bo",
+                    "H Litang",
+                    "W Li"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of …",
+                "abstract": "The ubiquitous presence of per-and polyfluoroalkyl substances (PFAS) is causing significant concern due to their hazardous and long-lasting properties. Large amounts of PFAS have"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S002216942500469X",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:8QyJG2gOasIJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=8QyJG2gOasIJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:8QyJG2gOasIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The influence of chain length on the sorption of C4-C10 perfluorocarboxylic acids during transport in a sand",
+                "author": [
+                    "Y Lyu",
+                    "B Wang",
+                    "ML Brusseau"
+                ],
+                "pub_year": "2023",
+                "venue": "Journal of Hazardous Materials Letters",
+                "abstract": "The impact of chain length on the retention and transport of perfluorocarboxylic acids (PFCAs) in a quartz sand was investigated. Short-chain (C4–C7: PFBA, PFPeA, PFHxA"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S2666911023000102",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:67q3WxgZkNIJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=67q3WxgZkNIJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 3,
+            "citedby_url": "/scholar?cites=15172654737019878123&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:67q3WxgZkNIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/pii/S2666911023000102"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Occurrence, Distribution, and Removal of PFAS in Aquatic Ecosystem",
+                "author": [
+                    "P Dhiman",
+                    "AL Srivstva",
+                    "A Kumar"
+                ],
+                "pub_year": "2025",
+                "venue": "Emerging Contaminants in Water",
+                "abstract": "Owing to the lower cost and broader applications of groups of per-and polyfluoroalkyl substances (PFASs), almost all commonly deployed commodities have been reported as"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://link.springer.com/chapter/10.1007/978-3-031-89591-3_15",
+            "author_id": [
+                "",
+                "",
+                "G15t0DQAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Ch9OmynPBdwJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=Ch9OmynPBdwJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Ch9OmynPBdwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Sources and transport of per-and polyfluoroalkyl substance (PFAS) in agricultural soil–plant systems",
+                "author": [
+                    "M Han",
+                    "C Qin",
+                    "Y Gao"
+                ],
+                "pub_year": "2025",
+                "venue": "New Contaminants",
+                "abstract": "Per-and polyfluoroalkyl substance (PFAS), a class of new contaminants, have garnered increasing research attention in recent years owing to their environmental persistence and"
+            },
+            "filled": false,
+            "gsrank": 18,
+            "pub_url": "https://www.maxapress.com/article/doi/10.48130/newcontam-0025-0007",
+            "author_id": [
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:xiFqDnt_AekJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=xiFqDnt_AekJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:xiFqDnt_AekJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.maxapress.com/article/doi/10.48130/newcontam-0025-0007"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Environmental Science",
+                "author": [
+                    "SM Iskander"
+                ],
+                "pub_year": "2024",
+                "venue": "NA",
+                "abstract": "The pervasive presence of per-and poly uoroalkyl substances (PFAS) in the environment is concerning due to their potential long-lasting and harmful effects on humans, animals, and"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://repository.rice.edu/bitstreams/e7584a54-6b76-4590-836f-0460a3e009ac/download",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:UHS70qrOY0AJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=UHS70qrOY0AJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:UHS70qrOY0AJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://repository.rice.edu/bitstreams/e7584a54-6b76-4590-836f-0460a3e009ac/download"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "New Mexico Water Resources Research Institute",
+                "author": [
+                    "R Li",
+                    "Y Zhang",
+                    "L Wang",
+                    "Y Ma",
+                    "D Rajapakshe"
+                ],
+                "pub_year": "2025",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are synthetic organofluorine chemicals that have been widely used in commercial products and industrial processes. Their ubiquitous"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf",
+            "author_id": [
+                "ppJTYksAAAAJ",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:D1s_95GTvVsJ:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=D1s_95GTvVsJ&ei=rCXLaNSUO8fOieoPt5CiiQg&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:D1s_95GTvVsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://nmwrri.nmsu.edu/publications/technical-reports/tr-documents/tr410.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Processes & Impacts",
+                "author": [
+                    "M Stahn",
+                    "S Grimme",
+                    "T Salthammer",
+                    "U Hohm",
+                    "WU Palm"
+                ],
+                "venue": "NA",
+                "pub_year": "NA",
+                "abstract": "The vapor pressure of a liquid or a sub-cooled liquid is a fundamental molecular property for describing the partitioning and the dynamics of organic pollutants in environmental"
+            },
+            "filled": false,
+            "gsrank": 21,
+            "pub_url": "https://pdfs.semanticscholar.org/7e91/744cf4498c6368da75e25d7e0e6cfa71c915.pdf",
+            "author_id": [
+                "9iYT7gT57t8C",
+                "4BbpuOAAAAAJ",
+                "SCFrsa4AAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:EIlzQHxnzmsJ:scholar.google.com/&output=cite&scirp=20&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=EIlzQHxnzmsJ&ei=uiXLaJyQEr-AieoPkb66wAo&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=7768260190615603472&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:EIlzQHxnzmsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://pdfs.semanticscholar.org/7e91/744cf4498c6368da75e25d7e0e6cfa71c915.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Bioaccumulation, Fate, and Treatment of Per-and Polyfluoroalkyl Substances (PFAS)",
+                "author": [
+                    "AJ Lewis"
+                ],
+                "pub_year": "2022",
+                "venue": "NA",
+                "abstract": "Per-and polyfluoroalkyl substances (PFAS) are a large and diverse class of man-made chemicals that are persistent and difficult to degrade in the environment. PFAS are"
+            },
+            "filled": false,
+            "gsrank": 22,
+            "pub_url": "https://search.proquest.com/openview/367c35d0c2306a288b9dc59122645ea5/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                "kZR7VuYAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:qdHW0PaFIl4J:scholar.google.com/&output=cite&scirp=21&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=qdHW0PaFIl4J&ei=uiXLaJyQEr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:qdHW0PaFIl4J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://researchdiscovery.drexel.edu/esploro/fulltext/doctoral/Bioaccumulation-Fate-and-Treatment-of-Per-/991019910614504721?repId=12432991240004721&mId=13432991230004721&institution=01DRXU_INST"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "PFOS 等およびその前駆体を対象にした物性比較と土壌・地下水中の挙動に関する特性の評価について",
+                "author": [
+                    "藤﨑幸市郎， 中村太郎， 塩尻大輔， 生越恵"
+                ],
+                "pub_year": "2023",
+                "venue": "… ・土壌汚染とその防止対策 …",
+                "abstract": "1. はじめに 1.1 有機フッ素化合物 (PFAS) 問題の現状近年, 土壌・地下水汚染を引き起こす可能性のある化学物質に対し, 様々な法規制の整備や見直しがなされている. 特に, ペルフルオロオクタン"
+            },
+            "filled": false,
+            "gsrank": 23,
+            "pub_url": "https://www.gepc.or.jp/engineer/pfos/kenkyu28_s4_17_doc.pdf",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:W9yTkbaZrnMJ:scholar.google.com/&output=cite&scirp=22&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D16492117452539805734%26scipsc%3D&citilm=1&update_op=library_add&info=W9yTkbaZrnMJ&ei=uiXLaJyQEr-AieoPkb66wAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:W9yTkbaZrnMJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.gepc.or.jp/engineer/pfos/kenkyu28_s4_17_doc.pdf"
+        }
+    ]
+}

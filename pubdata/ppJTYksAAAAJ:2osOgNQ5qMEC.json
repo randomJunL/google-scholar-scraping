@@ -1,0 +1,675 @@
+{
+    "A GIS-based framework for local agricultural decision-making and regional crop yield simulation": [
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Application of GIS in agriculture in promoting evidence-informed decision making for improving agriculture sustainability: a systematic review",
+                "author": [
+                    "M Mathenge",
+                    "BGJS Sonneveld",
+                    "JEW Broerse"
+                ],
+                "pub_year": "2022",
+                "venue": "Sustainability",
+                "abstract": "The objective of this review was to synthesize existing evidence on GIS and RS application in agriculture in enhancing evidence-informed policy and practice for improving agriculture"
+            },
+            "filled": false,
+            "gsrank": 1,
+            "pub_url": "https://www.mdpi.com/2071-1050/14/16/9974",
+            "author_id": [
+                "a8TcPtAAAAAJ",
+                "-etQ8AoAAAAJ",
+                "Zn-SCY4AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:P0op9GfLIToJ:scholar.google.com/&output=cite&scirp=0&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=P0op9GfLIToJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 84,
+            "citedby_url": "/scholar?cites=4188852775769688639&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:P0op9GfLIToJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2071-1050/14/16/9974"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Adoption of climate smart agricultural practices through women involvement in decision making process: Exploring the role of empowerment and …",
+                "author": [
+                    "P Shahbaz",
+                    "S Ul Haq",
+                    "A Abbas",
+                    "Z Batool",
+                    "BA Alotaibi"
+                ],
+                "pub_year": "2022",
+                "venue": "Agriculture",
+                "abstract": "The sustainability of global food production has been facing many threats, including climate change. The adaptation to such threats is both a challenge as well as an opportunity"
+            },
+            "filled": false,
+            "gsrank": 2,
+            "pub_url": "https://www.mdpi.com/2077-0472/12/8/1161",
+            "author_id": [
+                "YCURa6cAAAAJ",
+                "",
+                "mQz22OoAAAAJ",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:snBt37edOFgJ:scholar.google.com/&output=cite&scirp=1&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=snBt37edOFgJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 45,
+            "citedby_url": "/scholar?cites=6357004287086522546&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:snBt37edOFgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2077-0472/12/8/1161"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "ul Haq",
+                "author": [
+                    "P Shahbaz"
+                ],
+                "pub_year": "2022",
+                "venue": "Environ. Res",
+                "abstract": "Governments around the globe are trying to find sustainable solutions for lessening pressure on natural resources and reducing carbon emissions. Daily household"
+            },
+            "filled": false,
+            "gsrank": 3,
+            "pub_url": "https://www.academia.edu/download/94389472/pdf.pdf",
+            "author_id": [
+                "YCURa6cAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:q5UjzH5tZDIJ:scholar.google.com/&output=cite&scirp=2&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=q5UjzH5tZDIJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 36,
+            "citedby_url": "/scholar?cites=3631147590925653419&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:q5UjzH5tZDIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.academia.edu/download/94389472/pdf.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Application of Remote Sensing and Geographic Information Systems for Monitoring and Managing Chili Crops: A Systematic Review",
+                "author": [
+                    "Z Wang",
+                    "MA Akber",
+                    "AA Aziz"
+                ],
+                "pub_year": "2025",
+                "venue": "Remote Sensing",
+                "abstract": "Chili (Capsicum sp.) is a high-value crop cultivated by farmers, but its production is vulnerable to weather extremes (such as irregular rainfall, high temperatures, and storms)"
+            },
+            "filled": false,
+            "gsrank": 4,
+            "pub_url": "https://www.mdpi.com/2072-4292/17/16/2827",
+            "author_id": [
+                "",
+                "ORgSbuUAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jBx616CxD6wJ:scholar.google.com/&output=cite&scirp=3&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=jBx616CxD6wJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:jBx616CxD6wJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2072-4292/17/16/2827"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A comparison of moderate and high spatial resolution satellite data for modeling gross primary production and transpiration of native prairie, alfalfa, and winter wheat",
+                "author": [
+                    "J Celis",
+                    "X Xiao",
+                    "P Wagle",
+                    "J Basara",
+                    "H McCarthy"
+                ],
+                "pub_year": "2024",
+                "venue": "Agricultural and Forest …",
+                "abstract": "Although agroecosystems have a significant potential to offset carbon dioxide (CO 2), the amount of CO 2 captured can vary significantly depending on management practices"
+            },
+            "filled": false,
+            "gsrank": 5,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0168192323004872",
+            "author_id": [
+                "TegwPacAAAAJ",
+                "71350TcAAAAJ",
+                "4ye0qjcAAAAJ",
+                "4osNQTUAAAAJ",
+                "vSayX98AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:ithiQ6-bAWsJ:scholar.google.com/&output=cite&scirp=4&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=ithiQ6-bAWsJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=7710615214087133322&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:ithiQ6-bAWsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/am/pii/S0168192323004872"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Refinement of Cropland data layer with effective confidence layer interval and image filtering",
+                "author": [
+                    "R Maleki",
+                    "F Wu",
+                    "A Oubara",
+                    "L Fathollahi",
+                    "G Yang"
+                ],
+                "pub_year": "2024",
+                "venue": "Agriculture",
+                "abstract": "Various systems have been developed to process agricultural land data for better management of crop production. One such system is Cropland Data Layer (CDL), produced"
+            },
+            "filled": false,
+            "gsrank": 6,
+            "pub_url": "https://www.mdpi.com/2077-0472/14/8/1285",
+            "author_id": [
+                "",
+                "6gnk3J4AAAAJ",
+                "",
+                "kXUj-9EAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:IAg-Si1RX2oJ:scholar.google.com/&output=cite&scirp=5&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=IAg-Si1RX2oJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=7664934345768831008&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:IAg-Si1RX2oJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2077-0472/14/8/1285"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "National-scale 10 m annual maize maps for China and the contiguous United States using a robust index from Sentinel-2 time series",
+                "author": [
+                    "Y Huang",
+                    "B Qiu",
+                    "P Yang",
+                    "W Wu",
+                    "X Chen",
+                    "X Zhu"
+                ],
+                "pub_year": "2024",
+                "venue": "… and Electronics in …",
+                "abstract": "Accurate and continuous maps of maize distribution are essential for food security and sustainable agricultural development. However, there are no continuous national-scale and"
+            },
+            "filled": false,
+            "gsrank": 7,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0168169924004095",
+            "author_id": [
+                "",
+                "iggIk-MAAAAJ",
+                "",
+                "0hUU3OYAAAAJ",
+                "6gpqCdMAAAAJ",
+                "cY8cdPIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:oF6XLA-jMzgJ:scholar.google.com/&output=cite&scirp=6&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=oF6XLA-jMzgJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 6,
+            "citedby_url": "/scholar?cites=4049759775504162464&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:oF6XLA-jMzgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Cyberinformatics tool for in-season crop-specific land cover monitoring: Design, implementation, and applications of iCrop",
+                "author": [
+                    "C Zhang",
+                    "L Di",
+                    "L Lin",
+                    "H Zhao",
+                    "H Li",
+                    "A Yang"
+                ],
+                "pub_year": "2023",
+                "venue": "… and Electronics in …",
+                "abstract": "Cyberinformatics tools have supported decision makings in agriculture through cutting-edge big data, artificial intelligence/machine learning (AI/ML), and high-performance computing"
+            },
+            "filled": false,
+            "gsrank": 8,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0168169923005872",
+            "author_id": [
+                "GAjUx24AAAAJ",
+                "7U_hx20AAAAJ",
+                "Kg99EKkAAAAJ",
+                "90ed8n0AAAAJ",
+                "p12B0aQAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:YIqYUn4dHjQJ:scholar.google.com/&output=cite&scirp=7&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=YIqYUn4dHjQJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=3755471567662385760&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:YIqYUn4dHjQJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.sciencedirect.com/science/article/am/pii/S0168169923005872"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Quantifying the spatial water salinity threshold of saline water irrigation by applying distributed WAVES model",
+                "author": [
+                    "Q Yu",
+                    "F Wang",
+                    "M Zou",
+                    "S Ji",
+                    "M Li",
+                    "S Kang"
+                ],
+                "pub_year": "2024",
+                "venue": "Agricultural Systems",
+                "abstract": "CONTEXT Saline water irrigation presents a viable solution to alleviate freshwater scarcity. However, it's crucial to consider the threshold of salinity, as excessive levels can adversely"
+            },
+            "filled": false,
+            "gsrank": 9,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S0308521X23002445",
+            "author_id": [
+                "",
+                "",
+                "axup9aoAAAAJ",
+                "",
+                "",
+                "h-2N8hMAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:jqI08EossxsJ:scholar.google.com/&output=cite&scirp=8&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=jqI08EossxsJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 5,
+            "citedby_url": "/scholar?cites=1995987760224445070&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:jqI08EossxsJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Spatial analysis of factors influencing bacterial leaf blight in rice production",
+                "author": [
+                    "TM Ahmad",
+                    "MS Haider",
+                    "TO Randhir"
+                ],
+                "pub_year": "2023",
+                "venue": "Brazilian Journal of …",
+                "abstract": "Xanthomonas oryzae pv. oryzae (Xoo) causes bacterial leaf blight that is a major threat to rice production. Crop losses in extreme situations can reach up to75%, and millions of"
+            },
+            "filled": false,
+            "gsrank": 10,
+            "pub_url": "https://www.scielo.br/j/bjb/a/HwDBbgvWRL8G43P6cfJVGYc/",
+            "author_id": [
+                "Hq1fI1EAAAAJ",
+                "",
+                "3_JsdOIAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:mBrSiHakZ2kJ:scholar.google.com/&output=cite&scirp=9&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=mBrSiHakZ2kJ&ei=2CXLaJ-xMtXSieoPr9LxOQ&json=",
+            "num_citations": 11,
+            "citedby_url": "/scholar?cites=7595220125592197784&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:mBrSiHakZ2kJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.scielo.br/j/bjb/a/HwDBbgvWRL8G43P6cfJVGYc/"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Spatiotemporal Evolution of Winter Wheat Planting Area and Meteorology-Driven Effects on Yield under Climate Change in Henan Province of China",
+                "author": [
+                    "D Wang",
+                    "M Guo",
+                    "S Liu",
+                    "Y Li",
+                    "Q Dong",
+                    "X Gong",
+                    "J Ge"
+                ],
+                "pub_year": "2024",
+                "venue": "Plants",
+                "abstract": "This study examines the impact of climate change on winter wheat production in Henan Province. The analysis, under the utilization of GLASS LAI data, focuses on shifts in the"
+            },
+            "filled": false,
+            "gsrank": 11,
+            "pub_url": "https://www.mdpi.com/2223-7747/13/15/2109",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:q51hKvDFSYUJ:scholar.google.com/&output=cite&scirp=10&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=q51hKvDFSYUJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=9604425315638156715&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:q51hKvDFSYUJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2223-7747/13/15/2109"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Analysis of the Spatial-Temporal Distribution Characteristics of Climate and Its Impact on Winter Wheat Production in Shanxi Province, China, 1964–2018",
+                "author": [
+                    "D Wang",
+                    "M Guo",
+                    "X Feng",
+                    "Y Zhang",
+                    "Q Dong",
+                    "Y Li"
+                ],
+                "pub_year": "2024",
+                "venue": "Plants",
+                "abstract": "The possible influence of global climate changes on agricultural production is becoming increasingly significant, necessitating greater attention to improving agricultural production"
+            },
+            "filled": false,
+            "gsrank": 12,
+            "pub_url": "https://www.mdpi.com/2223-7747/13/5/706",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:FrbiTis-W40J:scholar.google.com/&output=cite&scirp=11&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=FrbiTis-W40J&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=10185803337956505110&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:FrbiTis-W40J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2223-7747/13/5/706"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A novel mathematical method to estimate rice phenological parameters across spatial scales for the ORYZA model",
+                "author": [
+                    "Q Yu",
+                    "L Ma",
+                    "Y Cui",
+                    "L Liu",
+                    "B Liu"
+                ],
+                "pub_year": "2024",
+                "venue": "European Journal of Agronomy",
+                "abstract": "While crop models are increasingly applied to large-scale areas, inadequate observation data make it difficult to calibrate the model's phenological parameters at the regional scale"
+            },
+            "filled": false,
+            "gsrank": 13,
+            "pub_url": "https://www.sciencedirect.com/science/article/pii/S1161030124002429",
+            "author_id": [
+                "",
+                "",
+                "",
+                "XOdmuU8AAAAJ",
+                "gxMjIZ0AAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:PLqISmb9344J:scholar.google.com/&output=cite&scirp=12&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=PLqISmb9344J&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 1,
+            "citedby_url": "/scholar?cites=10295225888971209276&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:PLqISmb9344J:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A bibliometric analysis of the application of remote sensing in crop spatial patterns: Current status, progress and future directions",
+                "author": [
+                    "P Xiao",
+                    "P Qian",
+                    "J Xu",
+                    "M Lu"
+                ],
+                "pub_year": "2022",
+                "venue": "Sustainability",
+                "abstract": "The crop spatial pattern (CSP) is the spatial expression of the planting structure, maturity and planting pattern of crops in a region or production unit. It reflects the situation of human"
+            },
+            "filled": false,
+            "gsrank": 14,
+            "pub_url": "https://www.mdpi.com/2071-1050/14/7/4104",
+            "author_id": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:oOdIMp7MQ9cJ:scholar.google.com/&output=cite&scirp=13&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=oOdIMp7MQ9cJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 8,
+            "citedby_url": "/scholar?cites=15511466521414657952&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:oOdIMp7MQ9cJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2071-1050/14/7/4104/pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Research on the Spatiotemporal Evolution Characteristics and Driving Factors of Cropland in Tanzania from 1990 to 2020",
+                "author": [
+                    "J Zhang",
+                    "Y Liu",
+                    "R Zhang",
+                    "J Fan",
+                    "Z Dai",
+                    "H Liang"
+                ],
+                "pub_year": "2025",
+                "venue": "Land",
+                "abstract": "Understanding the spatiotemporal dynamics of croplands is crucial for guiding agricultural transformation, food security, and sustainable land use in Africa. This study employs 30 m"
+            },
+            "filled": false,
+            "gsrank": 15,
+            "pub_url": "https://www.mdpi.com/2073-445X/14/9/1771",
+            "author_id": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:MYO6EGyPqdYJ:scholar.google.com/&output=cite&scirp=14&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=MYO6EGyPqdYJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:MYO6EGyPqdYJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.mdpi.com/2073-445X/14/9/1771"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "A comprehensive review of application of RS, GIS and GPS in agriculture India",
+                "author": [
+                    "S Bajaj",
+                    "S Mishra",
+                    "D Chouhan",
+                    "SS Bora"
+                ],
+                "pub_year": "2023",
+                "venue": "… of Environment and …",
+                "abstract": "Food and fibre, two of humanity's most fundamental requirements, are met by agriculture. In the last century, new farming methods have been introduced, such as the Green Revolution"
+            },
+            "filled": false,
+            "gsrank": 16,
+            "pub_url": "https://www.researchgate.net/profile/Deepak-Chouhan-2/publication/375536490_A_Comprehensive_Review_of_Application_of_RS_GIS_and_GPS_in_Agriculture_India/links/66bb1063299c327096c412d7/A-Comprehensive-Review-of-Application-of-RS-GIS-and-GPS-in-Agriculture-India.pdf",
+            "author_id": [
+                "",
+                "",
+                "AkQOBwcAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:bF89XD_n-VIJ:scholar.google.com/&output=cite&scirp=15&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=bF89XD_n-VIJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 4,
+            "citedby_url": "/scholar?cites=5979064239627525996&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:bF89XD_n-VIJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Deepak-Chouhan-2/publication/375536490_A_Comprehensive_Review_of_Application_of_RS_GIS_and_GPS_in_Agriculture_India/links/66bb1063299c327096c412d7/A-Comprehensive-Review-of-Application-of-RS-GIS-and-GPS-in-Agriculture-India.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Precision Farming for Food Security and Agricultural Land Restoration",
+                "author": [
+                    "K Nithinkumar",
+                    "A Panchadi",
+                    "S Bagrecha",
+                    "T Jena"
+                ],
+                "pub_year": "2025",
+                "venue": "Ecological Solutions to …",
+                "abstract": "Precision farming utilizes precise input application to increase crop yields over traditional methods, focusing on the 5Rs: right time, right amount, right place, right source, and right"
+            },
+            "filled": false,
+            "gsrank": 17,
+            "pub_url": "https://link.springer.com/chapter/10.1007/978-981-96-3392-0_13",
+            "author_id": [
+                "Eka92C4AAAAJ",
+                "9FlcdfAAAAAJ",
+                "HzmZdeAAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:83dy7aQjyEEJ:scholar.google.com/&output=cite&scirp=16&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=83dy7aQjyEEJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:83dy7aQjyEEJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Kadagonda-Nithinkumar/publication/391936316_Precision_Farming_for_Food_Security_and_Agricultural_Land_Restoration/links/68319ea58a76251f22e6c421/Precision-Farming-for-Food-Security-and-Agricultural-Land-Restoration.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "The spatial dimension of agriculture and food security: a GIS-based spatially explicit approach for integration of smallholder agriculture into Agribusiness",
+                "author": [
+                    "M Mathenge"
+                ],
+                "pub_year": "2022",
+                "venue": "NA",
+                "abstract": "Addressing the intertwined challenges of low agricultural productivity, food insecurity and non-market participation by poor smallholder households is a complex undertaking that"
+            },
+            "filled": false,
+            "gsrank": 18,
+            "pub_url": "https://research.vu.nl/en/publications/the-spatial-dimension-of-agriculture-and-food-security-a-gis-base",
+            "author_id": [
+                "a8TcPtAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:WDD2k1fRGOoJ:scholar.google.com/&output=cite&scirp=17&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=WDD2k1fRGOoJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 2,
+            "citedby_url": "/scholar?cites=16868462578390937688&as_sdt=2005&sciodt=0,5&hl=en",
+            "url_related_articles": "/scholar?q=related:WDD2k1fRGOoJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Simulating Irrigation Requirements in Lanoraie, Quebec Using Aquacrop: Optimizing Agricultural Needs in an Ecologically-Sensitive Environment",
+                "author": [
+                    "M Kilmartin"
+                ],
+                "pub_year": "2023",
+                "venue": "NA",
+                "abstract": "The use of modelling tools to predict the daily soil water balance has become widespread in the development of irrigation management strategies. These predictions provide insights at"
+            },
+            "filled": false,
+            "gsrank": 19,
+            "pub_url": "https://search.proquest.com/openview/79917608ff902ee1f15d96db8c3c0031/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "author_id": [
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:1FEMLN2_xuAJ:scholar.google.com/&output=cite&scirp=18&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=1FEMLN2_xuAJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:1FEMLN2_xuAJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://escholarship.mcgill.ca/downloads/jq085r78d"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "VU Research Portal",
+                "author": [
+                    "M Mathenge"
+                ],
+                "venue": "NA",
+                "pub_year": "NA",
+                "abstract": "VU Research Portal Page 1 VU Research Portal The Spatial Dimension of Agriculture and  Food Security Mathenge, Mwehe 2022 document version Publisher's PDF, also known as"
+            },
+            "filled": false,
+            "gsrank": 20,
+            "pub_url": "https://research.vu.nl/ws/portalfiles/portal/173058472/M%20M%20%20Mathenge%20-%20thesis.pdf",
+            "author_id": [
+                "a8TcPtAAAAAJ"
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:G7ZL7wshXAgJ:scholar.google.com/&output=cite&scirp=19&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D10%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=G7ZL7wshXAgJ&ei=6CXLaI7LFvrUieoP5YihyAo&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:G7ZL7wshXAgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://research.vu.nl/ws/portalfiles/portal/173058472/M%20M%20%20Mathenge%20-%20thesis.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "Technology as a tool for empowering women farmers in a climate-change scenario",
+                "author": [
+                    "G Anand",
+                    "P Kalaiselvi",
+                    "SP Sebastian",
+                    "MS Kumar"
+                ],
+                "venue": "NA",
+                "pub_year": "NA",
+                "abstract": "The impact of climate change is reshaping agricultural practices worldwide, disproportionately affecting vulnerable communities, particularly women farmers in"
+            },
+            "filled": false,
+            "gsrank": 21,
+            "pub_url": "https://www.researchgate.net/profile/Kalaiselvi-Periasamy/publication/388465553_Technology_as_a_tool_for_empowering_women_farmers_in_a_climate-change_scenario/links/684c0279b118b103825a48a1/Technology-as-a-tool-for-empowering-women-farmers-in-a-climate-change-scenario.pdf",
+            "author_id": [
+                "",
+                "8zZv0woAAAAJ",
+                "q4u5HgEAAAAJ",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:Ho2xa12ArDgJ:scholar.google.com/&output=cite&scirp=20&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=Ho2xa12ArDgJ&ei=_SXLaOSNHviu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:Ho2xa12ArDgJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://www.researchgate.net/profile/Kalaiselvi-Periasamy/publication/388465553_Technology_as_a_tool_for_empowering_women_farmers_in_a_climate-change_scenario/links/684c0279b118b103825a48a1/Technology-as-a-tool-for-empowering-women-farmers-in-a-climate-change-scenario.pdf"
+        },
+        {
+            "container_type": "Publication",
+            "source": "PUBLICATION_SEARCH_SNIPPET",
+            "bib": {
+                "title": "AGRICULTURAL TRANSFORMATION USING GIS AND SATELLITE IMAGE DATA IN NANDURBAR DISTRICT, MAHARASHTRA",
+                "author": [
+                    "SB Valvi",
+                    "RR Deore"
+                ],
+                "pub_year": "2025",
+                "venue": "Journal of East-West Thought (JET) ISSN (O) …",
+                "abstract": "This study investigates land use and land cover (LULC) changes and agricultural transformation in Nandurbar District, Maharashtra, India, between 2015 and 2025 using"
+            },
+            "filled": false,
+            "gsrank": 22,
+            "pub_url": "https://jetjournal.us/index.php/journals/article/view/415",
+            "author_id": [
+                "",
+                ""
+            ],
+            "url_scholarbib": "/scholar?hl=en&q=info:KwFToDQO1jwJ:scholar.google.com/&output=cite&scirp=21&hl=en",
+            "url_add_sclib": "/citations?hl=en&xsrf=&continue=/scholar%3Fhl%3Den%26start%3D20%26as_sdt%3D2005%26sciodt%3D0,5%26cites%3D1128263370012658869%26scipsc%3D&citilm=1&update_op=library_add&info=KwFToDQO1jwJ&ei=_SXLaOSNHviu6rQPhqiSkA8&json=",
+            "num_citations": 0,
+            "url_related_articles": "/scholar?q=related:KwFToDQO1jwJ:scholar.google.com/&scioq=&hl=en&as_sdt=2005&sciodt=0,5",
+            "eprint_url": "https://jetjournal.us/index.php/journals/article/download/415/251"
+        }
+    ]
+}

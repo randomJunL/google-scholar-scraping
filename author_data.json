@@ -1,0 +1,554 @@
+{
+    "container_type": "Author",
+    "filled": [
+        "basics",
+        "indices",
+        "counts",
+        "coauthors",
+        "publications",
+        "public_access"
+    ],
+    "scholar_id": "ppJTYksAAAAJ",
+    "source": "AUTHOR_PROFILE_PAGE",
+    "name": "Runwei Li",
+    "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=ppJTYksAAAAJ&citpid=2",
+    "affiliation": "New Mexico State University",
+    "organization": 11761345890736700625,
+    "interests": [
+        "Environmental Science",
+        "Environmental Engineering",
+        "Environmental Health"
+    ],
+    "email_domain": "@nmsu.edu",
+    "homepage": "https://ce.nmsu.edu/faculty-and-staff/faculty-profiles/runwei.html",
+    "citedby": 538,
+    "citedby5y": 506,
+    "hindex": 14,
+    "hindex5y": 14,
+    "i10index": 18,
+    "i10index5y": 17,
+    "cites_per_year": {
+        "2018": 9,
+        "2019": 21,
+        "2020": 45,
+        "2021": 76,
+        "2022": 98,
+        "2023": 85,
+        "2024": 111,
+        "2025": 91
+    },
+    "coauthors": [],
+    "publications": [
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Nitrogen retention of biochar derived from different feedstocks at variable pyrolysis temperatures",
+                "pub_year": "2018",
+                "citation": "Journal of Analytical and Applied Pyrolysis 133, 136-146, 2018"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:_FxGoFyzp5QC",
+            "num_citations": 198,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12236020252470658547",
+            "cites_id": [
+                "12236020252470658547"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Microwave-induced heavy metal removal from dewatered biosolids for cost-effective composting",
+                "pub_year": "2019",
+                "citation": "Journal of Cleaner Production 241, 118342, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:UebtZRa9Y70C",
+            "num_citations": 34,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15587706354939261907",
+            "cites_id": [
+                "15587706354939261907"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Landfill Leachate Treatment by Electrocoagulation and Fiber Filtration: Li et al.",
+                "pub_year": "2017",
+                "citation": "Water environment research 89 (11), 2015-2020, 2017"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:YsMSGLbcyi4C",
+            "num_citations": 32,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6365027053588539690",
+            "cites_id": [
+                "6365027053588539690"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Predicting the occurrence of short-chain PFAS in groundwater using machine-learned Bayesian networks",
+                "pub_year": "2022",
+                "citation": "Frontiers in Environmental Science 10 (https://doi.org/10.3389/fenvs.2022 …, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:MXK_kJrjxJIC",
+            "num_citations": 23,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13324487442740383745",
+            "cites_id": [
+                "13324487442740383745"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Effect of solution chemistry on the transport of short-chain and long-chain perfluoroalkyl carboxylic acids (PFCAs) in saturated porous media",
+                "pub_year": "2022",
+                "citation": "Chemosphere 303, 135160, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:5nxA0vEk-isC",
+            "num_citations": 23,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16492117452539805734",
+            "cites_id": [
+                "16492117452539805734"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Speciation and conversion of carbon and nitrogen in young landfill leachate during anaerobic biological pretreatment",
+                "pub_year": "2020",
+                "citation": "Waste Management 106, 88-98, 2020"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:d1gkVwhDpl0C",
+            "num_citations": 23,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=352144104000318404",
+            "cites_id": [
+                "352144104000318404"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "A GIS-based framework for local agricultural decision-making and regional crop yield simulation",
+                "pub_year": "2021",
+                "citation": "Agricultural Systems 193, 103213, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:2osOgNQ5qMEC",
+            "num_citations": 22,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1128263370012658869",
+            "cites_id": [
+                "1128263370012658869"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Bacterial-facilitated uranium transport in the presence of phytate at Savannah River Site",
+                "pub_year": "2019",
+                "citation": "Chemosphere 223, 351-357, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:roLk4NBRz8UC",
+            "num_citations": 22,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13226998407057225453",
+            "cites_id": [
+                "13226998407057225453"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Potentially functional variants of MAP3K14 in the NF-κB signaling pathway genes predict survival of HBV-related hepatocellular carcinoma patients",
+                "pub_year": "2022",
+                "citation": "Frontiers in Oncology 12, 990160, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:3fE2CSJIrl8C",
+            "num_citations": 20,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1074228795556956153",
+            "cites_id": [
+                "1074228795556956153"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Characterization of leachates from landfills containing MSW-I residues",
+                "pub_year": "2019",
+                "citation": "Journal of Hazardous, Toxic, and Radioactive Waste 23 (4), 04019013, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:Se3iqnhoufwC",
+            "num_citations": 17,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14422969652344796323",
+            "cites_id": [
+                "14422969652344796323"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Prognostic value of aspartate transaminase/alanine transaminase ratio in patients with hepatitis B virus-related hepatocellular carcinoma undergoing hepatectomy",
+                "pub_year": "2022",
+                "citation": "Frontiers in Oncology 12, 876900, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:Zph67rFs4hoC",
+            "num_citations": 16,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13964543265377571594",
+            "cites_id": [
+                "13964543265377571594"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Limiting factors of heavy metals removal during anaerobic biological pretreatment of municipal solid waste landfill leachate",
+                "pub_year": "2021",
+                "citation": "Journal of Hazardous Materials 416, 126081, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:9yKSN-GCB0IC",
+            "num_citations": 16,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=814316770841020578",
+            "cites_id": [
+                "814316770841020578"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "A novel risk score based on immune-related genes for hepatocellular carcinoma as a reliable prognostic biomarker and correlated with immune infiltration",
+                "pub_year": "2022",
+                "citation": "Frontiers in Immunology 13, 1023349, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:KlAtU1dfN6UC",
+            "num_citations": 15,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12068683477546247012",
+            "cites_id": [
+                "12068683477546247012"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Best management practices for sustaining agricultural production at Choctawhatchee Watershed in Alabama, USA, in response to climate change",
+                "pub_year": "2021",
+                "citation": "Air, Soil and Water Research 14, 1178622121991789, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:LkGwnXOMwfcC",
+            "num_citations": 14,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12912648591205624556",
+            "cites_id": [
+                "12912648591205624556"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Predicting groundwater PFOA exposure risks with Bayesian networks: Empirical impact of data preprocessing on model performance",
+                "pub_year": "2023",
+                "citation": "Environmental Science & Technology 57 (46), 18329-18338, 2023"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:YOwf2qJgpHMC",
+            "num_citations": 13,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3455477230570268404",
+            "cites_id": [
+                "3455477230570268404"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Reduction and bacterial adsorption of dissolved mercuric ion by indigenous bacteria at the Oak Ridge Reservation site",
+                "pub_year": "2021",
+                "citation": "Chemosphere 280, 130629, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:IjCSPb-OGe4C",
+            "num_citations": 11,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3144793382408185388",
+            "cites_id": [
+                "3144793382408185388"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "E. coli interactions, adhesion and transport in alumino-silica clays",
+                "pub_year": "2017",
+                "citation": "Colloids and Surfaces B: Biointerfaces 154, 82-88, 2017"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:eQOLeE2rZwMC",
+            "num_citations": 11,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6669511092482571254",
+            "cites_id": [
+                "6669511092482571254"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Agricultural greenhouse gas emissions in a data-scarce region using a scenario-based modeling approach: A case study in southeastern USA",
+                "pub_year": "2021",
+                "citation": "Agronomy 11 (7), 1323, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:Y0pCki6q_DkC",
+            "num_citations": 10,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6201056658495908048",
+            "cites_id": [
+                "6201056658495908048"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Spatial distribution and assembly processes of bacterial communities in northern Florida freshwater springs",
+                "pub_year": "2023",
+                "citation": "Environmental Research 235, 116584, 2023"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:ULOm3_A8WrAC",
+            "num_citations": 5,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11722280124872096936",
+            "cites_id": [
+                "11722280124872096936"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Cadmium–bacteria complexation and subsequent bacteria‐facilitated cadmium transport in saturated porous media",
+                "pub_year": "2019",
+                "citation": "Journal of environmental quality 48 (5), 1524-1533, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:W7OEmFMy1HYC",
+            "num_citations": 5,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6231398860487712353",
+            "cites_id": [
+                "6231398860487712353"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Potentially functional genetic variants in ferroptosis‐related CREB3 and GALNT14 genes predict survival of hepatitis B virus‐related hepatocellular carcinoma",
+                "pub_year": "2024",
+                "citation": "Cancer Medicine 13 (1), e6848, 2024"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:_kc_bZDykSQC",
+            "num_citations": 2,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1394940133302648133",
+            "cites_id": [
+                "1394940133302648133"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Bacillus sp. strain MRS-1: A potential candidate for uranyl biosorption from uranyl polluted sites",
+                "pub_year": "2023",
+                "citation": "Saudi Journal of Biological Sciences 30 (12), 103873, 2023"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:4TOpqqG69KYC",
+            "num_citations": 2,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18002584028065684810",
+            "cites_id": [
+                "18002584028065684810"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Adhesion of Colloids and Bacteria to Porous Media: A Critical Review",
+                "pub_year": "2019",
+                "citation": "Reviews of Adhesion and Adhesives 7 (4), 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:ufrVoPGSRksC",
+            "num_citations": 2,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11121446739822933947",
+            "cites_id": [
+                "11121446739822933947"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Adhesion of Colloids and Bacteria to Porous Media: A Critical Review",
+                "pub_year": "2020",
+                "citation": "Progress in Adhesion and Adhesives 5, 417-459, 2020"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:qjMakFHDy7sC",
+            "num_citations": 1,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2587099388355192406",
+            "cites_id": [
+                "2587099388355192406"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Electromagnetic Wave-Induced Heavy Metal Removal for Dewatered Biosolids Composting",
+                "pub_year": "2017",
+                "citation": "University of Florida Report 11395, 2017"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:hqOjcs7Dif8C",
+            "num_citations": 1,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16692217212630245375",
+            "cites_id": [
+                "16692217212630245375"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "New Mexico Water Resources Research Institute",
+                "pub_year": "2025",
+                "citation": ""
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:qxL8FJ1GzNcC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Prognostic Value of Aspartate Transaminase/Alanine Transaminase Ratio in Patients With Hepatitis B Virus-Related Hepatocellular Carcinoma Undergoing Hepatectomy",
+                "pub_year": "2022",
+                "citation": "Frontiers in Oncology 12, 876900, 2022"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:kNdYIx-mwKoC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Bio-Mobilization of Mercury by Selected Mercury-Resistant Strain and Indigenous Bacteria at Oak Ridge Site",
+                "pub_year": "2020",
+                "citation": "AGU Fall Meeting Abstracts 2020, H089-0005, 2020"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:WF5omc3nYNoC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Heavy Metal Removal, Complexation, and Facilitated Transport: Using Laboratorial Experiments to Study the Fate of Heavy Metal in the Environment",
+                "pub_year": "2020",
+                "citation": "The Florida State University, 2020"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:8k81kl-MbHgC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Ultrahigh resolution mass spectral characterization of carbon and nitrogen in a landfill leachate pretreated by a submerged anaerobic bioreactor",
+                "pub_year": "2019",
+                "citation": "ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY 258, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:Tyk-4Ss8FVUC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Uranium-bacteria complexation and bacteria-facilitated uranium transport in the presence of phytate at Savannah River site",
+                "pub_year": "2019",
+                "citation": "Abstracts of Papers of the American Chemical Society 257, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:0EnyYjriUFMC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Nitrogen sorption by biochar derived from different feedstocks and at different pyrolysis temperatures: Affecting factors and mechanisms",
+                "pub_year": "2018",
+                "citation": "ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY 255, 2018"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:UeHWp8X0CEIC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Multifunctional Energy-and Space-Saving Reactor for the Treatment of Landfill Leachate. Year II. Incorporation of Electrocoagulation",
+                "pub_year": "2016",
+                "citation": ""
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:zYLM7Y9cAGgC",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Surfactant-Modified Granular Activated Carbon for Adsorption of Mixtures of Per-and Polyfluoroalkyl Carboxylic Acids in Groundwater",
+                "citation": "Available at SSRN 5182593, 0"
+            },
+            "filled": false,
+            "author_pub_id": "ppJTYksAAAAJ:M3ejUd6NZC8C",
+            "num_citations": 0
+        }
+    ],
+    "public_access": {
+        "available": 13,
+        "not_available": 1
+    }
+}
